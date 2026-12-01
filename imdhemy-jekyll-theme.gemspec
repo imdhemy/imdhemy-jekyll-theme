@@ -32,7 +32,7 @@ Gem::Specification.new do |spec|
   ).select { |f| File.file?(f) }
 
   spec.add_runtime_dependency "jekyll", "~> 4.3"
-  spec.add_runtime_dependency "jekyll-feed", "~> 0.17.0"
+  spec.add_runtime_dependency "jekyll-feed", ">= 0.17", "< 0.19"
   spec.add_runtime_dependency "jekyll-paginate", "~> 1.1"
   spec.add_runtime_dependency "jekyll-archives", "~> 2.2"
   spec.add_runtime_dependency "jekyll-sitemap", "~> 1.4"
