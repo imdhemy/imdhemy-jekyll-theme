@@ -17,6 +17,6 @@
   "devDependencies": {
     "ionicons": "^8.1.1",
     "prettier": "^3.10.1",
-    "vite": "^8.2.2"
+    "vite": "^8.4.0"
   }
 }
