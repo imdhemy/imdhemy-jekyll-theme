@@ -45,11 +45,11 @@ while preserving this dependency direction.
 
 ## Current integration
 
-`assets/css/rebrand.scss` loads both components and the rebrand tokens.
+`assets/css/rebrand.scss` loads the page canvas component and the rebrand tokens.
 `_layouts/default.html` loads its generated stylesheet after the legacy
-stylesheet and applies both classes to the body. The page canvas owns the
+stylesheet and applies the page canvas class to the body. The page canvas owns the
 body background, replacing the visible legacy gradients through stylesheet
-order. Both components depend only on rebrand tokens.
+order. The component depends only on rebrand tokens.
 
 Light appearance is the default. Dark token values apply when the root element
 has `data-appearance="dark"`. Appearance switching is pending delivery.
