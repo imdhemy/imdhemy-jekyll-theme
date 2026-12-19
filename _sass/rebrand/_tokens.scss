@@ -1,0 +1,10 @@
+:root {
+  --rebrand-color-page: #eceff4;
+  --rebrand-color-accent: #5e81ac;
+  --rebrand-border-top-width: 4px;
+}
+
+:root[data-appearance="dark"] {
+  --rebrand-color-page: #2e3440;
+  --rebrand-color-accent: #88c0d0;
+}

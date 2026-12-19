@@ -16,6 +16,12 @@ previous deliverable.
 The current prototype is not approved. It serves as a base to start delivering
 incrementally, with each small slice reviewed and refined as we go.
 
+### Delivery rules
+
+Follow the [delivery workflow](../../.agents/rules/rebrand-delivery.md) and
+[stylesheet strategy](../../.agents/rules/rebrand-stylesheets.md).
+The [token index](tokens.md) and [component index](components.md) track delivered items.
+
 ## Incremental Refinement — 19 December 2026
 
 The user rejected an earlier Home typography and composition. Importance is
@@ -175,4 +181,5 @@ here, not run as part of this planning change.
 Review the [prototype collection](05-responsive-prototypes.md) beginning with
 `docs/rebrand/prototypes/index.html` and choose the first small delivery slice.
 Use the unapproved prototype as a starting point, reviewing and refining each
-slice incrementally.
+slice incrementally. Analyse the selected task's token and component needs
+using the linked delivery workflow before implementing it.
