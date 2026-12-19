@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en" data-appearance="light">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>Journal — Dhemy</title>
+    <script>try { document.documentElement.dataset.appearance = localStorage.getItem('rebrand-home-appearance') === 'dark' ? 'dark' : 'light'; } catch {}</script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="discovery.css">
+    <script src="prototype.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="page-wrap">
+      <header class="masthead">
+        <a class="wordmark" href="index.html" aria-label="Dhemy, home">dhemy<span>.</span></a>
+        <nav class="navigation" aria-label="Main navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="journal.html">Journal</a>
+          <a href="projects.html">Projects</a>
+          <a href="about.html">About me</a>
+        </nav>
+        <div class="header-tools">
+          <button class="search-toggle" type="button" title="Search (⌘K or Ctrl+K)" aria-keyshortcuts="Meta+k Control+k" aria-haspopup="dialog" aria-expanded="false" aria-controls="home-search" hidden>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="1.5"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+          Search
+          </button>
+          <button class="appearance" type="button" aria-label="Dark appearance" aria-pressed="false" title="Switch appearance" hidden>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M12 4a8 8 0 0 1 0 16Z" fill="currentColor"/></svg>
+          </button>
+          <noscript><a href="journal.html">Browse the journal</a></noscript>
+        </div>
+      </header>
+      <dialog id="home-search" class="home-search" aria-labelledby="search-title">
+        <h2 id="search-title" class="search-label">
+        Search the site
+        </h2>
+        <form class="search-form" role="search">
+          <label class="search-label" for="search-query">Search writing, projects, and About</label>
+          <div class="search-field">
+            <svg class="search-field-icon" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="6" stroke="currentColor" stroke-width="1.5"/><path d="m15 15 5 5" stroke="currentColor" stroke-width="1.5"/></svg>
+            <input id="search-query" type="search" role="combobox" name="q" placeholder="Search" autocomplete="off" maxlength="160" aria-autocomplete="list" aria-expanded="false" aria-describedby="search-status" aria-controls="search-results" autofocus>
+            <button class="search-clear" type="button" aria-label="Clear search" hidden>×</button>
+            <button class="search-close" type="button" aria-label="Close search">Esc</button>
+          </div>
+        </form>
+        <p id="search-status" class="search-status" role="status" aria-live="polite">
+        Search writing, projects, and About.
+        </p>
+        <ul id="search-results" class="search-results" role="listbox" aria-label="Search results" hidden>
+        </ul>
+        <div class="search-footer">
+          <a href="journal.html">Browse the journal <span aria-hidden="true">↗</span></a><span>↑ ↓ Select <span aria-hidden="true">·</span> Enter Open</span>
+        </div>
+      </dialog>
+      <main id="main" class="discovery-main" tabindex="-1">
+        <header class="archive-intro">
+          <p class="eyebrow">
+          <span class="tiny-rule" aria-hidden="true"></span> The journal
+          </p>
+          <h1>
+          Notes from the practice.
+          </h1>
+          <p>
+          Engineering, software design, and the details of building well.
+          </p>
+        </header>
+        <nav class="archive-tabs" aria-label="Browse writing">
+          <a href="journal.html" aria-current="page">All articles</a><a href="topic.html">Topics</a><a href="series.html">Series</a>
+        </nav>
+        <div class="archive-layout">
+          <section aria-labelledby="entries-title">
+            <h2 id="entries-title" class="archive-label">
+            Example articles
+            </h2>
+            <p class="fixture-note">
+            All 13 bundled example posts, newest first with filename ordering for matching dates. Series entries open their corresponding prototype part. Standalone fixtures link to excerpts below.
+            </p>
+            <ol class="archive-list">
+              <li>
+                <p class="eyebrow">
+                Standalone example
+                </p>
+                <h2>
+                <a href="#fixture-2022-12-31-after-the-series">After the series</a>
+                </h2>
+                <p class="archive-summary">
+                This post exists to verify that the last item in a series falls through to the normal next article navigation.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=8">Theme series part 8</a>
+                </h2>
+                <p class="archive-summary">
+                Part 8 of the linked series navigation example.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=7">Theme series part 7</a>
+                </h2>
+                <p class="archive-summary">
+                Part 7 of the linked series navigation example.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=6">Theme series part 6</a>
+                </h2>
+                <p class="archive-summary">
+                Part 6 of the linked series navigation example.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=5">Theme series part 5</a>
+                </h2>
+                <p class="archive-summary">
+                Part 5 of the linked series navigation example.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Standalone example
+                </p>
+                <h2>
+                <a href="#fixture-2022-12-26-between-series-posts">Between series posts</a>
+                </h2>
+                <p class="archive-summary">
+                This post exists to verify that series navigation ignores unrelated posts that appear between series entries in the global blog order.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=4">Theme series part 4</a>
+                </h2>
+                <p class="archive-summary">
+                Part 4 of the linked series navigation example.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=3">Theme series part 3</a>
+                </h2>
+                <p class="archive-summary">
+                Part 3 of the linked series navigation example.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=2">Theme series part 2</a>
+                </h2>
+                <p class="archive-summary">
+                Part 2 of the linked series navigation example.
+                </p>
+              </li>
+              <li>
+                <p class="eyebrow">
+                Theme series demo
+                </p>
+                <h2>
+                <a href="series-article.html?part=1">Theme series part 1</a>
+                </h2>
+                <p class="archive-summary">
+                Part 1 of the linked series navigation example.
+                </p>
+              </li>
+            </ol>
+            <nav class="archive-pagination" aria-label="Journal pages">
+              <a href="journal.html" aria-current="page" aria-label="Page 1, current page">1</a><a href="journal-page-2.html" aria-label="Page 2">2</a><a href="journal-page-2.html" rel="next">Next →</a>
+            </nav>
+            <p class="fixture-note">
+            Page 1 of 2 · Entries 1–10 of 13.
+            </p>
+          </section>
+          <aside class="archive-aside">
+            <h2>
+            Explore a subject
+            </h2>
+            <a href="topic.html">Theme examples</a><a href="series.html">Theme series demo</a><a href="https://imdhemy.com/blog">Read the live journal ↗</a>
+            <p>
+            These example posts exercise the design. Final editorial selections can change.
+            </p>
+          </aside>
+        </div>
+        <section id="fixture-2022-12-31-after-the-series" class="fixture-excerpt" aria-labelledby="title-2022-12-31-after-the-series">
+          <p class="eyebrow">
+          Standalone fixture excerpt
+          </p>
+          <h2 id="title-2022-12-31-after-the-series">
+          After the series
+          </h2>
+          <p>
+          This post exists to verify that the last item in a series falls through to the normal next article navigation.
+          </p>
+          <p class="fixture-note">
+          Source · example/_posts/2022-12-31-after-the-series.md
+          </p>
+          <a href="#entries-title">Back to articles ↑</a>
+        </section>
+        <section id="fixture-2022-12-26-between-series-posts" class="fixture-excerpt" aria-labelledby="title-2022-12-26-between-series-posts">
+          <p class="eyebrow">
+          Standalone fixture excerpt
+          </p>
+          <h2 id="title-2022-12-26-between-series-posts">
+          Between series posts
+          </h2>
+          <p>
+          This post exists to verify that series navigation ignores unrelated posts that appear between series entries in the global blog order.
+          </p>
+          <p class="fixture-note">
+          Source · example/_posts/2022-12-26-between-series-posts.md
+          </p>
+          <a href="#entries-title">Back to articles ↑</a>
+        </section>
+      </main>
+      <footer class="site-footer">
+        <div class="footer-signature">
+          <a class="wordmark" href="index.html" aria-label="Dhemy, home">dhemy<span>.</span></a>
+          <p>
+          Thoughtful software.<br>Shared openly.
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Find me elsewhere">
+          <p class="footer-label">
+          Connect and follow
+          </p>
+          <a href="mailto:imdhemy@gmail.com">Email Dhemy <span aria-hidden="true">↗</span></a>
+          <a href="https://imdhemy.com/feed.xml">Subscribe via RSS <span aria-hidden="true">↗</span></a>
+          <a href="https://github.com/imdhemy">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/imdhemy/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://twitter.com/imdhemy">Twitter <span aria-hidden="true">↗</span></a>
+        </nav>
+        <div class="footer-bottom">
+          <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+        </div>
+      </footer>
+      <p class="prototype-caption">
+      Discovery prototype · Local example content and selected live writing · Awaiting review
+      </p>
+    </div>
+  </body>
+</html>

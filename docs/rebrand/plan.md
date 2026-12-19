@@ -13,27 +13,27 @@ step at a time. Each step produces a small artifact that can be reviewed and
 shipped independently. We only choose the next step after accepting the
 previous deliverable.
 
+The current prototype is not approved. It serves as a base to start delivering
+incrementally, with each small slice reviewed and refined as we go.
+
+## Incremental Refinement — 19 December 2026
+
+The user rejected an earlier Home typography and composition. Importance is
+unclear, the palette lacks a recognizable primary role, and the page does not
+express a coherent, personal visual language or content story.
+
+Step 1 and Warm Editorial remain the basis. Reopen the presentation decisions
+in steps 2–4 for a focused refinement. Their revision proposals remain in review. The user authorized the current
+Home refinement as a prototype experiment. Earlier approval of individual tokens does
+not imply approval of the current composition.
+
+Review the proposed hierarchy, color roles, typography, and identity together.
+Then revise Home as one isolated experiment. Compare it with the revised criteria
+before extending to other pages. Keep production implementation as a later step.
+
 ## Delivery Outline
 
-### 1. Audit the current theme
-
-**Questions to answer**
-
-- Which pages, layouts, includes, and components exist today?
-- What works well, what causes friction, and what must remain compatible?
-- How does the theme behave across screen sizes, keyboard navigation, and
-  common content such as code, tables, and long articles?
-
-**Deliverable**
-
-An annotated audit of the current experience: page map, component inventory,
-responsive observations, accessibility baseline, and preservation constraints.
-
-**Ship boundary**
-
-Documentation only. No visual or template changes.
-
-### 2. Define the product and audience
+### 1. Define the product and audience — Complete
 
 **Questions to answer**
 
@@ -47,7 +47,9 @@ Documentation only. No visual or template changes.
 A one-page experience brief with audience, top tasks, content priorities,
 desired perception, and measurable success criteria.
 
-### 3. Select a brand direction
+**Completed:** [Experience brief](01-experience-brief.md)
+
+### 2. Select a brand direction — Refinement in review
 
 **Questions to answer**
 
@@ -61,7 +63,10 @@ desired perception, and measurable success criteria.
 Two or three named visual directions, each with keywords, reference examples,
 and trade-offs. One direction is selected before visual production begins.
 
-### 4. Establish the visual foundation
+**Completed:** [Brand direction](02-brand-direction.md). Warm Editorial is
+selected, with room to explore an original character later.
+
+### 3. Establish the visual foundation — Refinement in review
 
 **Questions to answer**
 
@@ -75,7 +80,11 @@ and trade-offs. One direction is selected before visual production begins.
 A small design-token specification: typography scale, color roles, spacing,
 interactive states, and accessibility contrast targets.
 
-### 5. Redesign the content system
+**Completed:** [Visual foundation](03-visual-foundation.md). Approved tokens
+cover typography, fixed light and dark color roles, restrained code coloring,
+spacing, surfaces, interactive states, and persistent appearance selection.
+
+### 4. Redesign the content system — Refinement in review
 
 **Questions to answer**
 
@@ -89,7 +98,11 @@ interactive states, and accessibility contrast targets.
 Component specifications with content hierarchy and states, prioritised by the
 order in which they should be implemented.
 
-### 6. Design representative responsive screens
+**Completed:** [Content system](04-content-system.md). Defines page hierarchy,
+reading and discovery components, series navigation, search, comments, Mermaid
+interaction, component states, and implementation priorities.
+
+### 5. Design representative responsive screens — In review
 
 **Questions to answer**
 
@@ -102,7 +115,14 @@ order in which they should be implemented.
 Approved desktop and mobile designs for representative pages, including empty,
 hover, focus, and overflow states where relevant.
 
-### 7. Implement the foundation
+**In review:** [Prototype collection and review log](05-responsive-prototypes.md).
+The initial homepage remains provisional. The user authorized extending the
+isolated prototype to Journal, topic, series, long and series articles, Projects,
+a case study, and About me. All screens remain subject to design review.
+Earlier desktop and narrow-width observations apply to Home only. Supporting
+page accessibility, responsive, interaction, and audience-task review is pending.
+
+### 6. Implement the foundation
 
 **Deliverable**
 
@@ -110,7 +130,7 @@ A shippable theme slice containing the approved tokens and base typography.
 Templates and page structure remain unchanged unless the approved foundation
 requires a minimal semantic adjustment.
 
-### 8. Implement components and pages incrementally
+### 7. Implement components and pages incrementally
 
 **Deliverable**
 
@@ -119,7 +139,7 @@ then reading content, then cards and listing pages, followed by optional
 enhancements. Each slice includes the pages it affects and a manual review
 checklist.
 
-### 9. Polish and release
+### 8. Polish and release
 
 **Deliverable**
 
@@ -139,9 +159,9 @@ upgrade notes.
 
 ## Likely Implementation Areas
 
-The audit will identify the exact files. Expected areas include Sass under
-`_sass/`, layouts under `_layouts/`, shared includes under `_includes/`, theme
-assets, configuration defaults, and user documentation.
+Expected areas include Sass under `_sass/`, layouts under `_layouts/`, shared
+includes under `_includes/`, theme assets, configuration defaults, and user
+documentation.
 
 ## Validation Approach
 
@@ -152,5 +172,7 @@ here, not run as part of this planning change.
 
 ## Next Step
 
-Start step 1 by producing the current-theme audit. Its findings determine the
-questions and scope of step 2.
+Review the [prototype collection](05-responsive-prototypes.md) beginning with
+`docs/rebrand/prototypes/index.html` and choose the first small delivery slice.
+Use the unapproved prototype as a starting point, reviewing and refining each
+slice incrementally.
