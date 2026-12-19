@@ -53,3 +53,13 @@ order. The component depends only on rebrand tokens.
 
 Light appearance is the default. Dark token values apply when the root element
 has `data-appearance="dark"`. Appearance switching is pending delivery.
+
+## Component boundaries
+
+Keep styles for one cohesive responsibility in a single component, file, and
+class. Split components when independent structure, behavior, or demonstrated
+reuse justifies the boundary. An individual CSS property alone does not justify
+a separate component.
+
+For example, the page canvas owns both the page background and theme top border.
+Keep distinct design values as separate tokens within the shared token file.
