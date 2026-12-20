@@ -97,16 +97,16 @@ testimonials:
 footer:
   identity:
     social:
-      - icon: "logo-github"
+      - icon: "github"
         url: "https://github.com/imdhemy"
         label: "GitHub"
-      - icon: "logo-twitter"
+      - icon: "twitter"
         url: "https://twitter.com/imdhemy"
         label: "Twitter"
-      - icon: "logo-linkedin"
+      - icon: "linkedin"
         url: "https://www.linkedin.com/in/imdhemy/"
         label: "LinkedIn"
-      - icon: "logo-youtube"
+      - icon: "youtube"
         url: "https://www.youtube.com/@imdhemy"
         label: "YouTube"
   explore:

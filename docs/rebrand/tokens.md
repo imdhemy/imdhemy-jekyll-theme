@@ -4,13 +4,10 @@ This document tracks tokens implemented through rebrand delivery tasks.
 Keep each token on one line with its name, description, and values, grouped
 under logical sections.
 
-## Implementation
+## Source
 
 Tokens are defined in `_sass/rebrand/_tokens.scss` and exported through
-`assets/css/rebrand.scss`. Light values are the default. Dark values apply
-when the root element has `data-appearance="dark"`, matching the prototype
-convention. The page canvas component consumes these tokens. The default layout loads the rebrand stylesheet. Appearance switching
-is pending delivery.
+`assets/css/rebrand.scss`.
 
 ## Colors
 
@@ -22,10 +19,6 @@ is pending delivery.
 - `--rebrand-border-top-width` — Theme top-border thickness of `4px` in both appearances.
 
 ## Footer delivery tokens
-
-These tokens follow the current footer prototype. Component consumption, font loading,
-responsive rules, and reduced-motion behavior remain pending delivery. Column ratios,
-breakpoints, and derived alignment offsets belong to component rules.
 
 ### Colors
 

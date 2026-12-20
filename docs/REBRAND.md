@@ -1,8 +1,8 @@
 # Rebrand configuration
 
-Agreed configuration for rebrand delivery. Footer implementation is pending.
-
 ## Footer
+
+Add these settings to `_config.yml`.
 
 ```yaml
 title: "Dhemy"
@@ -11,7 +11,7 @@ tagline: "Simple isn't easy; it's less complex."
 footer:
   identity:
     social:
-      - icon: "logo-github"
+      - icon: "github"
         url: "https://github.com/imdhemy"
         label: "GitHub"
 
@@ -22,20 +22,34 @@ footer:
     include: "footer/newsletter.html"
 ```
 
-- `title` supplies the linked wordmark.
-- `tagline` supplies the identity column's tagline.
-- `footer.identity.social` lists social links in display order. Each entry has an Ionicons `icon`, destination `url`, and accessible `label`.
-- `footer.explore.title` supplies the Explore heading.
-- Pages, posts, and collection documents opt into Explore with `explore: true` in front matter. Links use each item's `title` and generated URL. Omitted or false values exclude the item.
-- `footer.custom.include` names a file relative to `_includes/`. The file supplies the custom column's heading and content.
+### Identity
 
-To include an item in Explore, add this to its front matter:
+- `title` supplies the linked wordmark.
+- `tagline` supplies the tagline. Omit it to hide the tagline.
+- `footer.identity.social` lists social links in display order. Each entry has an `icon`, destination `url`, and accessible link name in `label`.
+
+Supported social icons are `github`, `linkedin`, `twitter`,
+`youtube`, and `rss`.
+
+### Explore
+
+`footer.explore.title` supplies the heading.
+
+Pages, posts, and collection documents opt in through front matter. Links use
+each item's `title` and generated URL.
 
 ```yaml
 explore: true
 explore_order: 1
 ```
 
-`explore_order` is optional and numeric. Lower values appear first. Items without
-an order appear afterward, alphabetically by title. Equal order values also sort
-alphabetically by title.
+Omitted or false `explore` values exclude the item. `explore_order` applies only
+when `explore: true` and is optional and numeric. Lower values appear first.
+Items without an order appear afterward, alphabetically by title. Equal order
+values also sort alphabetically by title.
+
+### Custom column
+
+`footer.custom.include` names a file relative to `_includes/`. The file supplies
+the column's heading and content. For example, `footer/newsletter.html` loads
+`_includes/footer/newsletter.html`.
