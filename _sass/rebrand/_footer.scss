@@ -131,6 +131,69 @@
       color: var(--rebrand-color-text);
     }
   }
+
+  &__custom {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+
+  &__description {
+    margin: 0 0 var(--rebrand-space-4);
+    color: var(--rebrand-color-text-secondary);
+  }
+
+  &__subscribe {
+    margin: 0;
+  }
+
+  &__email-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+
+  &__subscribe-row {
+    display: flex;
+    gap: var(--rebrand-space-2);
+
+    .rebrand-button {
+      --rebrand-button-hover-background: var(--rebrand-color-page);
+      flex-shrink: 0;
+    }
+  }
+
+  &__email {
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: var(--rebrand-size-target);
+    padding: var(--rebrand-space-2) var(--rebrand-space-3);
+    border: var(--rebrand-border-control-width) solid var(--rebrand-color-border-control);
+    border-radius: var(--rebrand-radius-control);
+    background: var(--rebrand-color-page);
+    color: var(--rebrand-color-text);
+    font: inherit;
+
+    &::placeholder {
+      color: var(--rebrand-color-text-muted);
+      opacity: 1;
+    }
+
+    &:focus-visible {
+      outline: var(--rebrand-focus-width) solid var(--rebrand-color-accent);
+      outline-offset: calc(-1 * var(--rebrand-focus-width));
+    }
+  }
+
+  &__honeypot {
+    position: absolute;
+    left: -5000px;
+  }
 }
 
 @keyframes rebrand-footer-icon-lift {

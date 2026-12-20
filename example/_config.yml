@@ -112,7 +112,12 @@ footer:
   explore:
     title: "Explore"
   custom:
-    include: "" # Set to a file path relative to _includes/.
+    include: "" # Path relative to _includes/; takes precedence over Mailchimp.
+    mailchimp:
+      action: "https://imdhemy.us6.list-manage.com/subscribe/post?u=6051ec1f57f4aac7c1db365b9&id=bc1bf9952d&f_id=001c7ae0f0"
+      honeypot: "b_6051ec1f57f4aac7c1db365b9_bc1bf9952d"
+      title: "Get the newsletter"
+      description: "Occasional notes on software development."
 
 theme_style:
   accent: "#3b82f6"

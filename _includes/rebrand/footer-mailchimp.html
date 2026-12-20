@@ -1,0 +1,39 @@
+<section class="rebrand-footer__custom" aria-labelledby="footer-newsletter-title">
+    <h2 class="rebrand-footer__heading" id="footer-newsletter-title">{{ include.mailchimp.title | default: 'Get the newsletter' | escape }}</h2>
+    {% if include.mailchimp.description and include.mailchimp.description != empty %}
+        <p class="rebrand-footer__description">{{ include.mailchimp.description | escape }}</p>
+    {% endif %}
+    <form
+        class="rebrand-footer__subscribe"
+        action="{{ include.mailchimp.action | escape }}"
+        method="post"
+        target="_self"
+    >
+        <label class="rebrand-footer__email-label" for="footer-email">Email address</label>
+        <div class="rebrand-footer__subscribe-row">
+            <input
+                class="rebrand-footer__email"
+                id="footer-email"
+                type="email"
+                name="EMAIL"
+                placeholder="Your email"
+                autocomplete="email"
+                required
+            >
+            <button
+                class="rebrand-button rebrand-button--primary"
+                type="submit"
+                name="subscribe"
+            >Subscribe</button>
+        </div>
+        <div class="rebrand-footer__honeypot" aria-hidden="true">
+            <input
+                type="text"
+                name="{{ include.mailchimp.honeypot | escape }}"
+                tabindex="-1"
+                autocomplete="off"
+                value=""
+            >
+        </div>
+    </form>
+</section>

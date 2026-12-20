@@ -19,7 +19,12 @@ footer:
     title: "Explore"
 
   custom:
-    include: "footer/newsletter.html"
+    include: ""
+    mailchimp:
+      action: ""
+      honeypot: ""
+      title: "Get the newsletter"
+      description: ""
 ```
 
 ### Identity
@@ -52,5 +57,23 @@ label.
 
 ### Custom column
 
-`footer.custom.include` names a file relative to `_includes/`. The file supplies
-the column's heading and content.
+A nonempty `footer.custom.include` takes precedence. Otherwise, Mailchimp renders
+only when both `action` and `honeypot` are set. If either is missing or empty,
+the column renders nothing.
+
+#### Include
+
+`footer.custom.include` names a file relative to `_includes/`, such as
+`footer/newsletter.html`. The file supplies the column's heading and content.
+A missing file fails the build.
+
+#### Mailchimp
+
+Set these fields under `footer.custom.mailchimp` using your Mailchimp embed code.
+
+- `action` is the complete form submission URL, with literal `&` query separators.
+- `honeypot` is the `name` of the hidden text input beginning with `b_`.
+- `title` supplies the heading. The default is “Get the newsletter”.
+- `description` supplies an optional plain-text paragraph. The default is empty.
+
+The form submits to Mailchimp, which displays the response.
