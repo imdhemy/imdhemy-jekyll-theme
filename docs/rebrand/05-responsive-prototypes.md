@@ -11,6 +11,23 @@ isolated static examples using relative CSS and script paths. They can be opened
 directly from disk. Fonts and existing live article imagery require a network
 connection, with system font fallbacks available.
 
+## Footer refinement — 20 December 2026
+
+All ten content prototypes share the revised three-column footer. The linked
+wordmark, LinkedIn/GitHub/RSS icon row, and tagline sit on the page background.
+Explore and the newsletter share a supporting surface and stack after the
+identity on mobile. Links strengthen on hover without underlines. Back to top
+is removed. Ionicons SVGs and their MIT notice are bundled under
+`prototypes/assets/ionicons/`. Social icons have a short smooth lift,
+disabled for reduced motion.
+
+The newsletter defaults to “Get the newsletter” with no introductory paragraph.
+Email input and Subscribe remain side by side. Subscription is unavailable in
+this static example, with a disabled button and visible status note. Production
+configuration, Mailchimp submission, and custom HTML overrides remain future
+delivery work. Browser and accessibility review are pending. No validation
+commands were run. The superseded custom icon specimen and its stylesheet were removed.
+
 ## Supporting Prototype Pages
 
 - [Journal](prototypes/journal.html), [topic](prototypes/topic.html), and
@@ -417,3 +434,111 @@ or automated validation commands were run for the content integration.
 
 Resolve the homepage direction first. Any accepted foundation or navigation
 changes should be reflected in steps 3 and 4 before extending this concept.
+
+### Footer density refinement — Pending review
+
+The user accepted the identity column and requested tighter Explore spacing
+and quieter focus styling. Explore uses 32px minimum rows on desktop with a
+fine hover pointer, retaining 44px rows on narrow screens and devices with a
+coarse pointer. Additional links extend the list naturally, with wrapping for
+long labels. This proposed footer exception to the foundation's blanket 44px
+minimum supports compact secondary navigation within Warm Editorial.
+
+Explore focus outlines follow the link text width with a 1px offset. The
+newsletter input uses an inset 2px accent outline, replacing the detached
+outline while retaining a visible focus indicator. The Home prototype caption
+was removed. Rendered focus, contrast and responsive review remain pending.
+No validation commands were run for this refinement.
+
+### Footer column balance refinement
+
+The user approved giving Explore more width, visually hiding the accessible
+email label to align the form with the first Explore link, and using a quieter
+outlined Subscribe button. The prototype retains the identity column's outer
+third and divides the closing panel 3:5 between Explore and newsletter. The
+label remains associated with the email field. The visual-only Subscribe
+button remains disabled. These shared styles apply across the content
+prototypes. Post-change visual review remains pending. No validation commands
+were run.
+
+### Shared button direction — 20 December 2026
+
+The user's preference for the outlined footer button establishes the common
+button direction. The visual foundation now specifies primary, secondary, and
+utility variants with shared geometry and interaction states. The prototype
+uses these classes across all ten content pages, including the hero, footer,
+shell/search, reading tools, and diagram controls. Hero and Subscribe share the
+outlined primary variant. Disabled Subscribe uses muted text and a solid
+boundary with the existing unavailable note. Bespoke hero accent-edge styling
+and duplicate reading-control rules were removed. Final visual approval and
+production implementation remain pending. No validation commands were run.
+
+### Footer alignment and disabled buttons
+
+Disabled buttons now retain the shared solid control boundary and muted text.
+The Explore link group is offset to align its first text row with the email
+field. Every link retains the same row height and equal spacing. The current
+column widths are retained. The shared button foundation reflects this approved
+refinement. Post-change browser review remains pending. No validation commands
+were run.
+
+### Unified Explore group alignment
+
+Explore links now share a single group alignment treatment. The first-link
+height exception was removed. All rows retain the established 32px desktop
+fine-pointer height or 44px narrow-screen/coarse-pointer height. The group
+receives half the difference between that row height and the shared 46px
+email-field height as top padding, aligning text centers without changing
+individual rows. Column widths and button rules are retained. The 7px or 1px
+offset is derived alignment geometry, not an additional spacing token.
+Post-change visual review remains pending. No validation commands were run.
+
+### Consistent prototype icons
+
+The remaining interface icons now use bundled Ionicons SVGs at 24px
+with currentColor and smooth geometry. This covers search, appearance (moon),
+clear search, destination arrows, section arrows, keyboard direction hints,
+and diagram pan controls across the content prototypes. Dynamic series links
+preserve their SVG arrows when their labels update. Decorative icons are
+hidden from assistive technology while control labels and native semantics
+remain. The illustrated reading-flow diagram remains content artwork. SVGs
+share the existing bundled MIT license. No icon font or package was installed.
+Post-change browser review remains pending. No validation commands were run.
+
+### Unified Ionicons direction — 20 December 2026
+
+Ionicons replaces the pixel icon exploration throughout the prototypes at the
+user's request. Copied SVGs use outline variants for search, appearance, clear,
+directional arrows, and external destinations. LinkedIn, GitHub, and RSS use
+the supplied logo shapes. Icons share a 24px display size and currentColor,
+with decorative SVGs hidden from assistive technology and control names retained.
+The footer's brief hover lift now uses ease-out motion with reduced-motion
+support. All selected source SVGs and the MIT license are bundled in
+`prototypes/assets/ionicons/`. The superseded Pixelarticons assets were removed.
+No icon font, runtime, or package installation is required. Post-change visual
+review remains pending. No validation commands were run.
+
+### Home closing section removed
+
+The user requested removing the repetitive Behind the work section, adding
+content only when it provides reader value. Home now leads directly from
+writing to the footer. The closing gap uses the established spacing scale,
+64px on desktop and 48px below 48rem. These gap values were selected for this
+refinement. The hero's About link now leads to the About prototype so it
+retains a working destination. This supersedes earlier Home handoff references
+to a personal closing section and supports deliberate hierarchy and restrained
+Warm Editorial presentation. Post-change visual review remains pending.
+No validation commands were run.
+
+### SVG consolidation
+
+All used SVG geometry now resides in separate source files. Icons reference
+the bundled Ionicons files directly, and the reading diagram has its own
+standalone source. Dynamic series navigation changes its icon reference
+instead of injecting paths. Diagram export reads the separate source and
+resolves appearance colors for standalone download. The deleted Home section's
+unused CSS and redundant icon sizing were removed, and Home footer spacing
+was consolidated with the owning responsive rules. Existing supporting-page
+styles, scripts, portrait, selected icons, and license remain in use. Serve
+the static prototypes over HTTP. Post-change visual and functional review
+remain pending. No validation commands were run.

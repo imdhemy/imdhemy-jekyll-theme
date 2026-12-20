@@ -1,4 +1,5 @@
 ---
+explore: true
 layout: post
 title: "Between series posts"
 date: 2022-12-26 12:00:00 +0000

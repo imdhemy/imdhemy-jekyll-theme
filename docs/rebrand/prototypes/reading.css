@@ -20,7 +20,6 @@
 .reading-body pre { margin: 0; padding: 1.25rem; overflow-x: auto; background: var(--surface); border-radius: 4px; white-space: pre; overflow-wrap: normal; line-height: 1.7; }
 .code-sample { margin: 1.5rem 0; min-width: 0; }
 .code-tools { display: flex; justify-content: space-between; align-items: center; padding: .5rem .75rem; border-bottom: 1px solid var(--line); background: var(--surface); font-size: .875rem; }
-.copy-code { min-height: 44px; padding: .5rem .75rem; border: 1px solid var(--control); border-radius: 4px; background: var(--page); cursor: pointer; }
 .syntax-keyword { color: var(--accent); font-weight: 600; }
 .syntax-string { color: var(--secondary); }
 .copy-status { font-size: .875rem; }
@@ -49,7 +48,6 @@
 @media (min-width: 1000px) { .reading-heading { margin-left: calc(200px + 3rem); } .series-reading .reading-heading { margin-inline: auto; } }
 @media (max-width: 999px) { .reading-layout { display: block; } .reading-toc { position: static; max-width: 760px; margin: 0 auto 2rem; border-block: 1px solid var(--line); } .reading-body { max-width: 760px; margin: auto; } }
 @media (max-width: 600px) { .reading-page { padding-block: 2rem 3rem; } .reading-heading h1 { font-size: 2.25rem; } .reading-body { font-size: 1.0625rem; } .reading-heading { margin-bottom: 2rem; } }
-.expand-diagram, .diagram-viewer button { min-height: 44px; padding: .5rem .75rem; border: 1px solid var(--control); border-radius: 4px; background: var(--page); cursor: pointer; }
 .diagram-viewer { width: min(1100px, calc(100% - 2rem)); max-height: calc(100dvh - 2rem); padding: 1.5rem; border: 1px solid var(--control); background: var(--page); color: var(--text); overflow: auto; }
 .diagram-viewer::backdrop { background: rgb(0 0 0 / 45%); }
 body:has(.diagram-viewer[open]) { overflow: hidden; }

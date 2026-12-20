@@ -35,8 +35,7 @@ create grouping. Yellow, orange, and green remain occasional illustration
 highlights, with no competing interface role.
 
 The primary blue is unsuitable for normal-sized text on the light background.
-Keep readable text in the approved ink colors. A primary action can use an ink
-surface with a blue marker. Preserve the existing contrast requirements.
+Keep readable text in the approved ink colors. Primary actions follow the shared outlined button direction below. Preserve the existing contrast requirements.
 
 ### Typography by Role
 
@@ -224,3 +223,77 @@ sans-serif supporting copy. Three selected articles use a wide lead and two
 smaller entries. Work and footer follow the active appearance. Light remains
 the default, with a saved explicit choice applied before paint. Presentation
 and homepage approval remain pending user review.
+
+## Shared Button Direction — 20 December 2026
+
+The user requested a common direction based on the preferred outlined footer
+button. Use the existing fixed palette and restrained Warm Editorial treatment
+across all actions. The prototype implements this direction for review.
+
+| Variant | Treatment | Use |
+|---|---|---|
+| Primary | Transparent surface, 1px control boundary, main text, weight 600 | Hero action and newsletter Subscribe |
+| Secondary | Same outlined geometry, main text, weight 400 | Copy code, expand diagram, viewer actions |
+| Utility | Transparent surface and border, main text, weight 400 | Search, clear, close, appearance |
+
+All variants use inherited interface typography, 4px corners, 44px minimum
+width and height, 10px vertical and 12px horizontal padding, and an 8px
+icon-to-label gap. Icon-only controls can use zero padding while retaining
+a 44px target. Links styled as actions keep native anchor semantics.
+
+- Hover uses the supporting surface on the page, or page color within a
+  supporting surface. Action labels have no underline.
+- Pressed actions use the decorative-divider surface, retaining main text.
+- Keyboard focus uses a 2px accent outline with a 1px offset. This overrides
+  the general 3px focus offset for buttons.
+- Disabled buttons retain readable muted text and use a solid control boundary,
+  a not-allowed cursor, and no hover or pressed treatment. Use native disabled
+  semantics and explain unavailable actions when needed. Utility borders remain
+  transparent unless disabled.
+- Background transitions use 120ms ease-out and are disabled for reduced motion.
+
+This direction supersedes the earlier hero's thick accent edge and filled
+primary-action proposal. Primary emphasis comes from placement and weight.
+Shared prototype styles live in `prototypes/style.css` under `.button` and its
+three variants. Production Sass components and tokens remain pending delivery.
+Rendered light/dark, interaction, and contrast review remain pending.
+
+## Shared Icon Direction — Ionicons
+
+Use copied Ionicons SVGs throughout the theme's proposed interface. Outline
+variants support the smooth typography and restrained Warm Editorial direction.
+Use the supplied LinkedIn, GitHub, and RSS logo shapes for social destinations.
+The source viewBox remains 512 × 512 with a 24px display box. Preserve source
+paths and strokes, mapping black strokes to currentColor. Use the same icon
+size, alignment, inherited colors, and control spacing across contexts.
+
+Icons beside text are decorative. Icon-only controls require accessible names
+and retain the shared 44px minimum control target. The footer social icons
+retain muted-to-main text emphasis and a brief 180ms ease-out hover lift.
+Reduced-motion preferences disable that lift. Other icons remain static.
+
+Prototype source assets and the MIT notice live in
+`prototypes/assets/ionicons/`; `.theme-icon` owns common rendering geometry.
+This supersedes the earlier pixel icon direction. Production integration and
+post-change rendered review remain pending.
+
+### Appearance icon states
+
+The switcher shows `moon-outline` in light appearance and `sunny-outline` in
+dark appearance, indicating the destination. CSS follows the root appearance
+attribute so saved appearance and subsequent toggles select the matching icon.
+The stable “Dark appearance” toggle name and aria-pressed state identify the
+current setting, while the tooltip names the destination action. Both SVGs
+are decorative. The sun SVG shares the bundled Ionicons MIT license.
+
+### Prototype SVG source ownership
+
+Each icon has one standalone SVG under `prototypes/assets/ionicons/`, with an
+`icon` fragment ID. Prototype markup uses SVG `use` references to those files,
+retaining the common display box, currentColor, and accessible control names.
+Icon geometry is maintained only in the source file. The reading-flow artwork
+is separately owned by `prototypes/assets/reading-flow.svg`. Its viewer reuses
+that source, and download resolves the source into a standalone SVG with the
+active appearance colors. Serve the prototypes over HTTP for external SVG
+references and diagram-source fetching. Production Jekyll integration remains
+a separate delivery task.

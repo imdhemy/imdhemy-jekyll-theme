@@ -2,6 +2,7 @@ theme: "imdhemy-jekyll-theme"
 url: "https://example.com"
 baseurl: "/example"
 title: "Imdhemy"
+tagline: "Simple isn't easy; it's less complex."
 description: "A simple and clean Jekyll theme for your blog"
 github:
   build_revision: "1.0.0"
@@ -94,16 +95,29 @@ testimonials:
       lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
 footer:
-  bg_image: "/images/theme/social.png"
-  social:
-    - icon: "logo-github"
-      url: "https://github.com/imdhemy"
-    - icon: "logo-twitter"
-      url: "https://twitter.com/imdhemy"
-    - icon: "logo-linkedin"
-      url: "https://www.linkedin.com/in/imdhemy/"
-    - icon: "logo-youtube"
-      url: "https://www.youtube.com/@imdhemy"
+  identity:
+    social:
+      - icon: "github"
+        url: "https://github.com/imdhemy"
+        label: "GitHub"
+      - icon: "twitter"
+        url: "https://twitter.com/imdhemy"
+        label: "Twitter"
+      - icon: "linkedin"
+        url: "https://www.linkedin.com/in/imdhemy/"
+        label: "LinkedIn"
+      - icon: "youtube"
+        url: "https://www.youtube.com/@imdhemy"
+        label: "YouTube"
+  explore:
+    title: "Explore"
+  custom:
+    include: "" # Path relative to _includes/; takes precedence over Mailchimp.
+    mailchimp:
+      action: "https://imdhemy.us6.list-manage.com/subscribe/post?u=6051ec1f57f4aac7c1db365b9&id=bc1bf9952d&f_id=001c7ae0f0"
+      honeypot: "b_6051ec1f57f4aac7c1db365b9_bc1bf9952d"
+      title: "Get the newsletter"
+      description: "Occasional notes on software development."
 
 theme_style:
   accent: "#3b82f6"

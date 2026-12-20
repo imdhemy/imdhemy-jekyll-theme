@@ -1,0 +1,9 @@
+{% assign custom_include = site.footer.custom.include %}
+{% assign mailchimp = site.footer.custom.mailchimp %}
+{% if custom_include and custom_include != empty %}
+    <div class="rebrand-footer__custom">
+        {% include {{ custom_include }} %}
+    </div>
+{% elsif mailchimp.action and mailchimp.action != empty and mailchimp.honeypot and mailchimp.honeypot != empty %}
+    {% include rebrand/footer-mailchimp.html mailchimp=mailchimp %}
+{% endif %}

@@ -347,3 +347,23 @@ the relevant delivery slice using existing patterns and content compatibility.
 This step specifies component behavior. Production code, final screen layouts,
 new article or case-study copy, logo work, character exploration, and dependency
 changes remain outside this deliverable.
+
+## Shared Actions
+
+Use the [shared button direction](03-visual-foundation.md#shared-button-direction--20-december-2026)
+for action links and buttons. Hero and newsletter use primary, reading tools
+and diagram controls use secondary, and shell/search controls use utility.
+Keep ordinary navigation and editorial links in their documented link styles.
+Use `.button` with `.button-primary`, `.button-secondary`, or `.button-utility`
+in the isolated prototypes. All variants share geometry, palette, and states.
+Subscribe remains natively disabled with an explanatory note in the static
+prototype. Final configuration and submission behavior belong to production
+delivery.
+
+## Shared Interface Icons
+
+Follow the [Ionicons foundation](03-visual-foundation.md#shared-icon-direction--ionicons)
+for shell controls, navigation arrows, search, footer destinations, and reading
+controls. Copy selected SVGs directly, preserving semantic control labels and
+hiding decorative SVGs. Dynamic series navigation retains the same icon source
+when its labels update. The reading-flow illustration is content artwork.

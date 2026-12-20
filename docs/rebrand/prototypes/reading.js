@@ -18,9 +18,10 @@ if (seriesTitle) {
   previous.hidden = part === 1;
   next.hidden = part === 8;
   previous.href = `series-article.html?part=${part - 1}`;
-  previous.textContent = `← Previous · Theme series part ${part - 1}`;
+  previous.replaceChildren(next.querySelector(`svg`).cloneNode(true), document.createTextNode(` Previous · Theme series part ${part - 1}`));
+  previous.querySelector(`use`).setAttribute(`href`, `assets/ionicons/arrow-back-outline.svg#icon`);
   next.href = `series-article.html?part=${part + 1}`;
-  next.textContent = `Next · Theme series part ${part + 1} →`;
+  next.firstChild.textContent = `Next · Theme series part ${part + 1} `;
 }
 
 document.querySelectorAll('.copy-code').forEach((button) => {
@@ -71,9 +72,6 @@ if (diagramOpener) {
   const viewer = document.querySelector('.diagram-viewer');
   const canvas = viewer.querySelector('.viewer-canvas');
   const diagram = document.querySelector('.diagram-sample svg').cloneNode(true);
-  diagram.querySelector('title').id = 'viewer-diagram-title';
-  diagram.querySelector('desc').id = 'viewer-diagram-description';
-  diagram.setAttribute('aria-labelledby', 'viewer-diagram-title viewer-diagram-description');
   canvas.append(diagram);
   let zoom = 1;
   let offsetX = 0;
@@ -93,7 +91,7 @@ if (diagramOpener) {
   viewer.querySelector('.viewer-close').addEventListener('click', () => viewer.close());
   viewer.addEventListener('close', () => diagramOpener.focus());
   viewer.querySelectorAll('[data-diagram-action]').forEach((button) => {
-    button.addEventListener('click', () => {
+    button.addEventListener('click', async () => {
       const action = button.dataset.diagramAction;
       if (action === 'zoom-in') zoom = Math.min(4, zoom + .25);
       if (action === 'zoom-out') zoom = Math.max(.5, zoom - .25);
@@ -104,7 +102,11 @@ if (diagramOpener) {
       if (action === 'down') offsetY += 40;
       if (action === 'download') {
         try {
-          const exported = diagram.cloneNode(true);
+          const response = await fetch('assets/reading-flow.svg');
+          if (!response.ok) throw new Error('Diagram source unavailable');
+          const source = new DOMParser().parseFromString(await response.text(), 'image/svg+xml');
+          if (source.querySelector('parsererror')) throw new Error('Invalid diagram source');
+          const exported = source.documentElement;
           exported.removeAttribute('style');
           exported.setAttribute('xmlns', 'http://www.w3.org/2000/svg');
           const style = getComputedStyle(document.documentElement);

@@ -1,4 +1,7 @@
 ---
+explore: true
+explore_title: "Super Mario"
+explore_order: 3
 title: "What doesn't kill us makes us shorter, Super Mario"
 created_at: 2022-12-22 00:00:00 +0000
 updated_at: 2022-12-22 00:00:00 +0000
