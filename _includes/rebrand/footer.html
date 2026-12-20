@@ -1,22 +1,6 @@
-<footer class='rebrand-footer'>
-    <div class='rebrand-footer__identity'>
-        <a class='rebrand-footer__wordmark' href="{{ '/' | relative_url }}">
-            {{ site.title | escape }}<span class='rebrand-footer__accent' aria-hidden='true'>.</span>
-        </a>
-        {% if site.footer.identity.social.size > 0 %}
-        <nav class='rebrand-footer__social' aria-label='Social links'>
-            {% for social in site.footer.identity.social %}
-            <a class='rebrand-footer__social-link'
-               href="{{ social.url | relative_url | escape }}"
-               aria-label='{{ social.label | default: social.url | escape }}'
-            >
-                <ion-icon class='rebrand-footer__icon' name='logo-{{ social.icon | escape }}' aria-hidden='true'></ion-icon>
-            </a>
-            {% endfor %}
-        </nav>
-        {% endif %}
-        {% if site.tagline and site.tagline != empty %}
-        <p class='rebrand-footer__tagline'>{{ site.tagline | escape }}</p>
-        {% endif %}
+<footer class="rebrand-footer">
+    {% include rebrand/footer-identity.html %}
+    <div class="rebrand-footer__closing">
+        {% include rebrand/footer-explore.html %}
     </div>
 </footer>

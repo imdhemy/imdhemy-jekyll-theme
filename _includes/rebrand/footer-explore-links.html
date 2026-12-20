@@ -1,0 +1,19 @@
+{% comment %}Liquid cannot sort by a fallback expression. Sort normalized labels, then render every matching item.{% endcomment %}
+{%- capture newline %}
+{% endcapture -%}
+{%- capture labels -%}
+    {%- for item in include.items -%}
+        {{- item.explore_title | default: item.title | normalize_whitespace -}}{{- newline -}}
+    {%- endfor -%}
+{%- endcapture -%}
+{%- assign sorted_labels = labels | split: newline | uniq | sort -%}
+{%- for label in sorted_labels -%}
+    {%- for item in include.items -%}
+        {%- assign item_label = item.explore_title | default: item.title | normalize_whitespace -%}
+        {%- if item_label == label -%}
+            <li class="rebrand-footer__explore-item">
+                <a class="rebrand-footer__explore-link" href="{{ item.url | relative_url | escape }}">{{ item_label | escape }}</a>
+            </li>
+        {%- endif -%}
+    {%- endfor -%}
+{%- endfor -%}

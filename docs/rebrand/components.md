@@ -6,4 +6,4 @@
 
 ## Footer
 
-- `rebrand-footer` — Responsive footer container and identity column with linked site title, optional tagline, and labeled social links, implemented in `_includes/rebrand/footer.html` and `_sass/rebrand/_footer.scss`.
+- `rebrand-footer` — Responsive footer container, identity column, and front-matter-driven Explore navigation, implemented in `_includes/rebrand/footer.html`, `_includes/rebrand/footer-identity.html`, `_includes/rebrand/footer-explore.html`, `_includes/rebrand/footer-explore-links.html`, and `_sass/rebrand/_footer.scss`.

@@ -24,32 +24,33 @@ footer:
 
 ### Identity
 
-- `title` supplies the linked wordmark.
-- `tagline` supplies the tagline. Omit it to hide the tagline.
-- `footer.identity.social` lists social links in display order. Each entry has an `icon`, destination `url`, and accessible link name in `label`.
+- `site.title` supplies the linked wordmark.
+- `site.tagline` supplies the optional tagline. Omit it to hide the tagline.
+- `footer.identity.social` lists social links in display order.
 
-Supported social icons are `github`, `linkedin`, `twitter`,
-`youtube`, and `rss`.
+Each social entry has an `icon`, destination `url`, and accessible link name in
+`label`. Supported icons are `github`, `linkedin`, `twitter`, `youtube`, and `rss`.
 
 ### Explore
 
-`footer.explore.title` supplies the heading.
-
-Pages, posts, and collection documents opt in through front matter. Links use
-each item's `title` and generated URL.
+`footer.explore.title` supplies the heading. Pages, posts, and collection
+documents select links through front matter.
 
 ```yaml
 explore: true
+explore_title: "Journal"
 explore_order: 1
 ```
 
-Omitted or false `explore` values exclude the item. `explore_order` applies only
-when `explore: true` and is optional and numeric. Lower values appear first.
-Items without an order appear afterward, alphabetically by title. Equal order
-values also sort alphabetically by title.
+- `explore` includes the item when `true`. Omit it or set it to `false` to exclude it.
+- `explore_title` optionally overrides the link label, falling back to `title`.
+- `explore_order` optionally sets a numeric position.
+
+Links use each item's generated URL. Ordered items appear first, with lower
+numbers first. Equal orders and unordered items sort alphabetically by displayed
+label.
 
 ### Custom column
 
 `footer.custom.include` names a file relative to `_includes/`. The file supplies
-the column's heading and content. For example, `footer/newsletter.html` loads
-`_includes/footer/newsletter.html`.
+the column's heading and content.

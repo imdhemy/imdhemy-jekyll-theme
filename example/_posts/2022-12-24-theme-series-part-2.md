@@ -1,4 +1,6 @@
 ---
+explore: true
+explore_title: "A series example"
 layout: post
 title: "Theme series part 2"
 created_at: 2022-12-24 00:00:00 +0000

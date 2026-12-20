@@ -1,0 +1,13 @@
+{% comment %}Pagination copies share the original page's source path and follow it in site.pages.{% endcomment %}
+{% assign explore_items = site.pages | concat: site.documents | where: 'explore', true | uniq: 'path' %}
+{% assign ordered_items = explore_items | where_exp: 'item', 'item.explore_order != nil' | sort: 'explore_order' | group_by: 'explore_order' %}
+{% assign unordered_items = explore_items | where_exp: 'item', 'item.explore_order == nil' %}
+<nav class="rebrand-footer__explore" aria-labelledby="footer-explore-title">
+    <h2 class="rebrand-footer__heading" id="footer-explore-title">{{ site.footer.explore.title | escape }}</h2>
+    <ul class="rebrand-footer__links" role="list">
+        {% for group in ordered_items %}
+            {% include rebrand/footer-explore-links.html items=group.items %}
+        {% endfor %}
+        {% include rebrand/footer-explore-links.html items=unordered_items %}
+    </ul>
+</nav>
