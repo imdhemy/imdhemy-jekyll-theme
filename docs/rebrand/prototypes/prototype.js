@@ -1,7 +1,9 @@
 const appearance = document.querySelector('.appearance');
 
 function syncAppearance() {
-  appearance.setAttribute('aria-pressed', String(document.documentElement.dataset.appearance === 'dark'));
+  const isDark = document.documentElement.dataset.appearance === 'dark';
+  appearance.setAttribute('aria-pressed', String(isDark));
+  appearance.title = isDark ? 'Switch to light appearance' : 'Switch to dark appearance';
 }
 
 appearance.hidden = false;
