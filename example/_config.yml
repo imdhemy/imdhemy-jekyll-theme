@@ -94,6 +94,18 @@ testimonials:
     content: |
       lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
 
+personal:
+  title: "Lately"
+  chess:
+    username: "imdhemy"
+
+collections:
+  personal:
+    output: false
+
+# Personal entries use author for books and studio for games (arrays of names).
+# Author takes priority; entries with neither are omitted when rendered.
+# Cover is optional (placeholder when rendered); rating is optional from 1 to 5.
 footer:
   identity:
     social:
