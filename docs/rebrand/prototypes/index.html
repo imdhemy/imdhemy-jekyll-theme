@@ -10,6 +10,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.css" integrity="sha384-q94+BZtLrkL1/ohfjR8c6L+A6qzNH9R2hBLwyoAfu3i/WCvQjzL2RQJ3uNHDISdU" crossorigin="anonymous">
+  <link rel="stylesheet" href="personal.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha384-1H217gwSVyLSIfaLxHbE7dRb3v4mYCKbpQvzx0cegeju1MVsGrX5xXxAvs/HgeFs" crossorigin="anonymous" defer></script>
+  <script src="https://unpkg.com/@chrisoakman/chessboardjs@1.0.0/dist/chessboard-1.0.0.min.js" integrity="sha384-8Vi8VHwn3vjQ9eUHUxex3JSN/NFqUg3QbPyX8kWyb93+8AC/pPWTzj+nHtbC5bxD" crossorigin="anonymous" defer></script>
+  <script src="personal.js" defer></script>
   <script src="prototype.js" defer></script>
 </head>
 <body id="top">
@@ -130,6 +135,29 @@
           </ol>
         </section>
       </section>
+      <section class="personal-section" aria-labelledby="personal-title">
+        <h2 id="personal-title">Lately</h2>
+        <p class="personal-sample">Prototype · Demonstration chess match</p>
+        <div class="personal-grid">
+          <article class="personal-album"><h3>Reading</h3><button class="personal-preview" data-personal="reading" aria-label="Open reading album — The First 90 Days" aria-haspopup="dialog"><span class="personal-art book-art album-stack" aria-hidden="true"><span class="album-rear"><img src="assets/the-standout-developer.png" alt="" width="1005" height="1301" loading="lazy"></span><img src="assets/the-first-90-days.png" alt="" width="993" height="1500" loading="lazy"></span></button></article>
+          <article class="personal-album"><h3>Playing</h3><button class="personal-preview" data-personal="playing" aria-label="Open playing album — PES 2019" aria-haspopup="dialog"><span class="personal-art game-art album-stack" aria-hidden="true"><span class="game-cover album-rear"><img src="assets/the-last-of-us-remastered.png" alt="" width="1263" height="1500" loading="lazy"></span><span class="game-cover"><img src="assets/pes-2019.png" alt="" width="1263" height="1500" loading="lazy"></span></span></button></article>
+          <article class="personal-chess"><h3>Recent game</h3><button class="personal-preview" data-personal="chess" aria-label="Replay A quick checkmate" aria-haspopup="dialog"><span class="personal-art chess-art" aria-hidden="true"><span class="chess-board" id="chess-preview"></span></span></button></article>
+        </div>
+      </section>
+      <dialog class="personal-dialog" aria-labelledby="personal-dialog-title">
+        <div class="personal-dialog-header"><h2 id="personal-dialog-title">Reading</h2><button class="button button-utility" id="personal-close" autofocus>Close</button></div>
+        <div class="personal-dialog-body">
+          <div class="personal-media">
+            <div class="personal-gallery">
+              <div id="personal-artwork"></div>
+              <div class="personal-controls"><button class="button button-secondary" id="personal-previous" aria-label="Previous entry">←</button><button class="button button-secondary" id="personal-next" aria-label="Next entry">→</button></div>
+            </div>
+            <div class="personal-counter"><span id="personal-position"></span></div>
+          </div>
+          <div id="personal-content" tabindex="0" role="region" aria-label="Entry details"></div>
+        </div>
+        <p id="personal-announcement" class="personal-sr-only" role="status" aria-atomic="true"></p>
+      </dialog>
     </main>
     <footer class="site-footer home-footer">
       <div class="footer-signature">
