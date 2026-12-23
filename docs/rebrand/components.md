@@ -13,3 +13,11 @@
 ## Controls
 
 - `rebrand-button` — Outlined button with primary emphasis and interaction states, implemented in `_sass/rebrand/_button.scss`.
+
+## Personal section
+
+- `rebrand-personal` — Reading/Playing classification, ordering, static previews, empty states, cover placeholders, and inert entry markup; responsive cover/placeholder and dialog styling delivered, progressive album interaction delivered, implemented in `_includes/rebrand/personal.html`, `_includes/rebrand/personal-album.html`, `_includes/rebrand/personal-cover.html`, and `_includes/rebrand/personal-entry.html`, `_sass/rebrand/_personal.scss`, and `assets/js/src/rebrand/personal.js`.
+
+## Shared layout
+
+- `rebrand-container` — Border-box 1280px shared container with 48px/32px/16px responsive gutters, implemented in `_sass/rebrand/_container.scss` and used by footer and personal-section markup.

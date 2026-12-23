@@ -1,0 +1,25 @@
+<article class="rebrand-personal__album" data-personal-album="{{ include.kind }}">
+    <h3>{{ include.title }}</h3>
+    {% if include.entries.size > 0 %}
+        <div class="rebrand-personal__preview" data-personal-preview>
+            {% for entry in include.entries limit: 2 %}
+                <span
+                    class="rebrand-personal__preview-cover{% if forloop.index == 2 %} rebrand-personal__preview-cover--rear{% endif %}">
+                    {% include rebrand/personal-cover.html entry=entry %}
+                </span>
+            {% endfor %}
+            <span
+                class="rebrand-personal__preview-title">{{ include.entries.first.title | escape }}</span>
+        </div>
+        {% for entry in include.entries %}
+            <template
+                data-personal-entry
+                data-title="{{ entry.title | escape }}"
+                data-current="{% if entry.current == false %}false{% else %}true{% endif %}">
+                {% include rebrand/personal-entry.html entry=entry kind=include.kind %}
+            </template>
+        {% endfor %}
+    {% else %}
+        <p class="rebrand-personal__empty">{{ include.empty }}</p>
+    {% endif %}
+</article>

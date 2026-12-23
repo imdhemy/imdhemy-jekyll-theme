@@ -1,0 +1,63 @@
+{% assign personal_sorted = site.personal_entries | sort: 'date' | reverse %}
+{% assign personal_reading = '' | split: ',' %}
+{% assign personal_playing = '' | split: ',' %}
+{% for personal_current_pass in (1..2) %}
+    {% for personal_entry in personal_sorted %}
+        {% assign personal_current = true %}
+        {% if personal_entry.current == false %}{% assign personal_current = false %}{% endif %}
+        {% if personal_current_pass == 1 and personal_current == false %}{% continue %}{% endif %}
+        {% if personal_current_pass == 2 and personal_current %}{% continue %}{% endif %}
+        {% if personal_entry.author.size > 0 %}
+            {% assign personal_reading = personal_reading | push: personal_entry %}
+        {% elsif personal_entry.studio.size > 0 %}
+            {% assign personal_playing = personal_playing | push: personal_entry %}
+        {% endif %}
+    {% endfor %}
+{% endfor %}
+<div class="rebrand-container">
+    <section class="rebrand-personal" aria-labelledby="personal-title" data-personal-section>
+        <h2 id="personal-title">{{ site.personal.title | default: 'Lately' | escape }}</h2>
+        <div class="rebrand-personal__albums">
+            {% include rebrand/personal-album.html entries=personal_reading kind='reading' title='Reading' empty='No books added yet.' %}
+            {% include rebrand/personal-album.html entries=personal_playing kind='playing' title='Playing' empty='No games added yet.' %}
+        </div>
+    </section>
+</div>
+<dialog
+    id="personal-dialog"
+    class="rebrand-personal__dialog"
+    aria-labelledby="personal-dialog-title"
+    data-personal-dialog>
+    <header class="rebrand-personal__dialog-header">
+        <h2 id="personal-dialog-title">Reading</h2>
+        <button class="rebrand-button" type="button" data-personal-close autofocus>Close</button>
+    </header>
+    <div class="rebrand-personal__dialog-content" data-personal-content>
+        <div class="rebrand-personal__media">
+            <div class="rebrand-personal__gallery">
+                <div class="rebrand-personal__artwork-host" data-personal-artwork></div>
+                <div class="rebrand-personal__controls" role="group" aria-label="Album navigation">
+                    <button
+                        class="rebrand-button"
+                        type="button"
+                        data-personal-previous
+                        aria-label="Previous entry">←</button>
+                    <button
+                        class="rebrand-button"
+                        type="button"
+                        data-personal-next
+                        aria-label="Next entry">→</button>
+                </div>
+            </div>
+            <div
+                class="rebrand-personal__counter"
+                data-personal-counter><span data-personal-position></span></div>
+        </div>
+        <div class="rebrand-personal__details-host" data-personal-details></div>
+    </div>
+    <p
+        class="rebrand-personal__announcement"
+        role="status"
+        aria-atomic="true"
+        data-personal-announcement></p>
+</dialog>

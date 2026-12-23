@@ -1,0 +1,9 @@
+{% if include.entry.cover and include.entry.cover != '' %}
+    <img
+        class="rebrand-personal__cover"
+        src="{{ include.entry.cover | relative_url | escape }}"
+        alt=""
+        loading="lazy">
+{% else %}
+    <span class="rebrand-personal__placeholder">{{ include.entry.title | escape }}</span>
+{% endif %}
