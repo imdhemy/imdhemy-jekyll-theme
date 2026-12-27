@@ -1,0 +1,10 @@
+<article
+    class="rebrand-personal__chess"
+    data-personal-chess
+    data-username="{{ include.username | escape }}"
+    data-pieces-url="{{ '/assets/images/chess/pieces.svg' | relative_url | escape }}">
+    <h3>Recent game</h3>
+    <div class="rebrand-personal__chess-state" data-chess-state>
+        <p data-chess-message role="status">Enable JavaScript to load the recent game.</p>
+    </div>
+</article>

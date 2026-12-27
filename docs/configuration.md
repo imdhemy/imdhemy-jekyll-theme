@@ -221,16 +221,11 @@ theme_style:
   border: "#c9d8f2"
 ```
 
-## Footer Social Links
+## Footer and Personal Section
 
-```yaml
-footer:
-  social:
-    - icon: logo-github
-      url: "https://github.com/your-user"
-    - icon: logo-linkedin
-      url: "https://linkedin.com/in/your-user"
-```
+Use the current [footer](./manual/footer.md) and
+[personal-section](./manual/personal.md) manual pages for configuration and
+content authoring.
 
 ## Optional Sections
 

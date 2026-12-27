@@ -1,0 +1,19 @@
+.rebrand-container {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--rebrand-size-container);
+  margin-inline: auto;
+  padding-inline: var(--rebrand-space-7);
+}
+
+@media (max-width: 1000px) {
+  .rebrand-container {
+    padding-inline: var(--rebrand-space-6);
+  }
+}
+
+@media (max-width: 48rem) {
+  .rebrand-container {
+    padding-inline: var(--rebrand-space-4);
+  }
+}

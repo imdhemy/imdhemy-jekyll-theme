@@ -1,0 +1,68 @@
+{% assign entry = include.entry %}
+{% assign personal_subtitle = entry.subtitle | default: '' | strip %}
+{% assign personal_score = nil %}
+{% if entry.current == false
+    and entry.rating >= 1
+    and entry.rating <= 5 %}
+    {% assign personal_score = entry.rating %}
+{% endif %}
+<article class="rebrand-personal__entry">
+    <div class="rebrand-personal__artwork">
+        {% include rebrand/personal-cover.html entry=entry %}
+    </div>
+    <div
+        class="rebrand-personal__details"
+        tabindex="0"
+        role="region"
+        aria-label="Entry details">
+        <div class="rebrand-personal__entry-heading">
+            <div class="rebrand-personal__entry-title">
+                {% if include.kind == 'reading' %}
+                    <ion-icon name="book-outline" aria-hidden="true"></ion-icon>
+                {% else %}
+                    <ion-icon name="game-controller-outline" aria-hidden="true"></ion-icon>
+                {% endif %}
+                <h3>{{ entry.title | escape }}</h3>
+            </div>
+            {% if personal_subtitle != '' %}
+                <p class="rebrand-personal__subtitle">{{ personal_subtitle | escape }}</p>
+            {% endif %}
+            <p class="rebrand-personal__creator">
+                {% if include.kind == 'reading' %}
+                    <ion-icon name="create-outline" aria-hidden="true"></ion-icon>
+                    <span
+                        class="rebrand-personal__sr-only">Author </span><span>{{ entry.author | join: ', ' | escape }}</span>
+                {% else %}
+                    <ion-icon name="business-outline" aria-hidden="true"></ion-icon>
+                    <span
+                        class="rebrand-personal__sr-only">Studio </span><span>{{ entry.studio | join: ', ' | escape }}</span>
+                {% endif %}
+            </p>
+            <div class="rebrand-personal__review">
+                <div
+                    class="rebrand-personal__rating"
+                    role="img"
+                    aria-label="{% if personal_score %}{{ personal_score }} out of 5 stars{% else %}Not rated yet{% endif %}">
+                    {% for star in (1..5) %}
+                        {% if personal_score and star <= personal_score %}
+                            <ion-icon
+                                name="star"
+                                class="rebrand-personal__star-filled"
+                                aria-hidden="true"></ion-icon>
+                        {% else %}
+                            <ion-icon name="star-outline" aria-hidden="true"></ion-icon>
+                        {% endif %}
+                    {% endfor %}
+                </div>
+                <p class="rebrand-personal__status">
+                    {% if include.kind == 'reading' %}
+                        {% if entry.current == false %}Previously read{% else %}Currently reading{% endif %}
+                    {% else %}
+                        {% if entry.current == false %}Previously played{% else %}Currently playing{% endif %}
+                    {% endif %}
+                </p>
+            </div>
+        </div>
+        <div class="rebrand-personal__caption">{{ entry.content | markdownify }}</div>
+    </div>
+</article>

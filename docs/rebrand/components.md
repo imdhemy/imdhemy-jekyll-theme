@@ -12,4 +12,14 @@
 
 ## Controls
 
-- `rebrand-button` — Outlined button with primary emphasis and interaction states, implemented in `_sass/rebrand/_button.scss`.
+- `rebrand-button` — Outlined button with primary emphasis, transparent-border utility variant, and interaction states, implemented in `_sass/rebrand/_button.scss`.
+
+## Personal section
+
+- `rebrand-personal` — Reading/Playing classification, ordering, static previews, empty states, cover placeholders, responsive dialogs, and progressive album interaction, implemented in `_includes/rebrand/personal.html`, `_includes/rebrand/personal-album.html`, `_includes/rebrand/personal-cover.html`, and `_includes/rebrand/personal-entry.html`, `_sass/rebrand/_personal.scss`, `assets/js/src/rebrand/personal.js`, and `assets/js/src/rebrand/personal-dialog.js`.
+
+- `rebrand-personal-chess` — Optional Chess.com latest completed standard-game preview, loading/empty/retry states, and shared-dialog replay with player-side orientation and move navigation, implemented in `_includes/rebrand/personal-chess.html` and `assets/js/src/rebrand/chess*.js`; board/piece styling in `_sass/rebrand/_personal.scss`, attributed piece sprite in `assets/images/chess/`.
+
+## Shared layout
+
+- `rebrand-container` — Border-box 1280px shared container with 48px/32px/16px responsive gutters, implemented in `_sass/rebrand/_container.scss` and used by footer and personal-section markup.

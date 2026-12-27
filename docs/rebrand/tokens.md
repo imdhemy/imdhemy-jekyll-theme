@@ -68,3 +68,27 @@ Tokens are defined in `_sass/rebrand/_tokens.scss` and exported through
 - `--rebrand-duration-icon` — Social icon lift duration. `180ms`.
 - `--rebrand-easing-standard` — Control and icon motion easing. `ease-out`.
 - `--rebrand-icon-lift` — Social icon vertical lift. `-2px`.
+
+## Personal section delivery tokens
+
+- `--rebrand-color-divider` — Subtle section and dialog boundaries. Light `#d8dee9`, dark `#4c566a`.
+- `--rebrand-shadow-cover` — Cover depth. Light `0 4px 16px rgb(46 52 64 / 10%)`, dark `0 4px 16px rgb(0 0 0 / 16%)`.
+- `--rebrand-color-backdrop` — Dialog backdrop in both appearances. `rgb(20 25 35 / 65%)`.
+- `--rebrand-radius-dialog` — Dialog corners. `8px`.
+- `--rebrand-space-9` — Desktop personal-section separation. `6rem`.
+- `--rebrand-font-editorial` — Entry title family. `Newsreader, Georgia, serif`; Newsreader weight 500 loaded by `_sass/rebrand/_fonts.scss`.
+- `--rebrand-font-size-section` — Section/dialog heading size. `1.75rem`.
+- `--rebrand-font-size-album` — Album heading size. `1.375rem`.
+- `--rebrand-font-size-entry` — Responsive entry title size. `clamp(1.75rem, 2.5vw, 2rem)`.
+- `--rebrand-font-weight-medium` — Editorial heading weight. `500`.
+- `--rebrand-tracking-heading` — Heading tracking. `-.02em`.
+- `--rebrand-line-height-heading` — Editorial heading line height. `1.2`.
+
+Personal styles consume these tokens from `_sass/rebrand/_personal.scss` through
+`assets/css/rebrand.scss`. Cover sizing contains each supplied image without
+cropping; users trim covers before adding them. Missing covers use a neutral
+surface and entry title.
+
+## Shared container
+
+- `--rebrand-size-container` — Border-box maximum width shared by footer and personal section. `1280px`; responsive inline gutters reuse spacing steps 7, 6, and 4.

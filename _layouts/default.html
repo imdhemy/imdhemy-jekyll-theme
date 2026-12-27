@@ -31,7 +31,11 @@
     <main id="main-content" tabindex="-1">
         {{ content }}
     </main>
-    {% include rebrand/footer.html %}
+    {% if page.layout == "home" %}
+        {% include rebrand/footer.html variant="home" %}
+    {% else %}
+        {% include rebrand/footer.html %}
+    {% endif %}
 </div>
 
 <!-- Main JS file -->

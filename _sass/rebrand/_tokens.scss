@@ -8,8 +8,17 @@
   --rebrand-color-text-muted: #4c566a;
   --rebrand-color-border-control: #4c566a;
   --rebrand-color-surface-pressed: #d8dee9;
+  --rebrand-color-divider: #d8dee9;
+  --rebrand-color-backdrop: rgb(20 25 35 / 65%);
 
   // Typography
+  --rebrand-font-editorial: Newsreader, Georgia, serif;
+  --rebrand-font-size-section: 1.75rem;
+  --rebrand-font-size-album: 1.375rem;
+  --rebrand-font-size-entry: clamp(1.75rem, 2.5vw, 2rem);
+  --rebrand-font-weight-medium: 500;
+  --rebrand-tracking-heading: -.02em;
+  --rebrand-line-height-heading: 1.2;
   --rebrand-font-interface: Inter, system-ui, sans-serif;
   --rebrand-font-size-interface: 1rem;
   --rebrand-font-size-small: .875rem;
@@ -21,6 +30,7 @@
   --rebrand-tracking-wordmark: -.05em;
 
   // Spacing
+  --rebrand-space-9: 6rem;
   --rebrand-space-1: .25rem;
   --rebrand-space-2: .5rem;
   --rebrand-space-3: .75rem;
@@ -30,7 +40,11 @@
   --rebrand-space-7: 3rem;
   --rebrand-space-8: 4rem;
 
+  // Layout
+  --rebrand-size-container: 1280px;
+
   // Borders and controls
+  --rebrand-radius-dialog: 8px;
   --rebrand-border-top-width: 4px;
   --rebrand-border-control-width: 1px;
   --rebrand-radius-control: 4px;
@@ -42,6 +56,9 @@
   // Icons
   --rebrand-size-icon: 24px;
 
+  // Shadows
+  --rebrand-shadow-cover: 0 4px 16px rgb(46 52 64 / 10%);
+
   // Motion
   --rebrand-duration-control: 120ms;
   --rebrand-duration-icon: 180ms;
@@ -50,6 +67,7 @@
 }
 
 :root[data-appearance="dark"] {
+  // Colors
   --rebrand-color-page: #2e3440;
   --rebrand-color-accent: #88c0d0;
   --rebrand-color-surface: #3b4252;
@@ -58,4 +76,8 @@
   --rebrand-color-text-muted: #d8dee9;
   --rebrand-color-border-control: #d8dee9;
   --rebrand-color-surface-pressed: #4c566a;
+  --rebrand-color-divider: #4c566a;
+
+  // Shadows
+  --rebrand-shadow-cover: 0 4px 16px rgb(0 0 0 / 16%);
 }

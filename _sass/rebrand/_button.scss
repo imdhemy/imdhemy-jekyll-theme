@@ -20,11 +20,15 @@
     font-weight: var(--rebrand-font-weight-semibold);
   }
 
-  &:not(:disabled):hover {
+  &--utility {
+    border-color: transparent;
+  }
+
+  &:not(:disabled):not([aria-disabled="true"]):hover {
     background: var(--rebrand-button-hover-background, var(--rebrand-color-surface));
   }
 
-  &:not(:disabled):active {
+  &:not(:disabled):not([aria-disabled="true"]):active {
     background: var(--rebrand-color-surface-pressed);
   }
 
@@ -33,7 +37,8 @@
     outline-offset: var(--rebrand-focus-offset);
   }
 
-  &:disabled {
+  &:disabled,
+  &[aria-disabled="true"] {
     color: var(--rebrand-color-text-muted);
     cursor: not-allowed;
   }
