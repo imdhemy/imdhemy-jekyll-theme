@@ -1,3 +1,4 @@
+{% assign personal_chess_username = site.personal.chess.username | default: '' | strip %}
 {% assign personal_sorted = site.personal_entries | sort: 'date' | reverse %}
 {% assign personal_reading = '' | split: ',' %}
 {% assign personal_playing = '' | split: ',' %}
@@ -17,9 +18,12 @@
 <div class="rebrand-container">
     <section class="rebrand-personal" aria-labelledby="personal-title" data-personal-section>
         <h2 id="personal-title">{{ site.personal.title | default: 'Lately' | escape }}</h2>
-        <div class="rebrand-personal__albums">
+        <div class="rebrand-personal__albums{% if personal_chess_username != '' %} rebrand-personal__albums--with-chess{% endif %}">
             {% include rebrand/personal-album.html entries=personal_reading kind='reading' title='Reading' empty='No books added yet.' %}
             {% include rebrand/personal-album.html entries=personal_playing kind='playing' title='Playing' empty='No games added yet.' %}
+            {% if personal_chess_username != '' %}
+                {% include rebrand/personal-chess.html username=personal_chess_username %}
+            {% endif %}
         </div>
     </section>
 </div>
@@ -30,7 +34,7 @@
     data-personal-dialog>
     <header class="rebrand-personal__dialog-header">
         <h2 id="personal-dialog-title">Reading</h2>
-        <button class="rebrand-button" type="button" data-personal-close autofocus>Close</button>
+        <button class="rebrand-button rebrand-button--utility" type="button" data-personal-close autofocus>Close</button>
     </header>
     <div class="rebrand-personal__dialog-content" data-personal-content>
         <div class="rebrand-personal__media">

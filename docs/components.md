@@ -3,7 +3,7 @@
 ## Layouts
 
 - `default`: global shell, header, footer, and asset loading.
-- `home`: hero + contributions + testimonials + latest posts + social section.
+- `home`: hero + contributions + certificates + testimonials + latest posts + personal section. See the [personal-section manual](./manual/personal.md).
 - `blog`: page header + paginated post list + pagination + social section.
 - `archive`: archive header + filtered post list.
 - `post`: post header + content + comments + post navigation + related posts.
@@ -43,7 +43,7 @@
 
 - `site.navigation`
 - `site.author`
-- `site.footer.social`
+- Footer configuration is described in the [footer manual](./manual/footer.md).
 - `site.contributions` (optional)
 - `site.testimonials` (optional)
 - `site.theme_text` (optional)

@@ -9,7 +9,8 @@ Applies to rebrand delivery tasks.
 
 The [token tracker](../../docs/rebrand/tokens.md) and [component tracker](../../docs/rebrand/components.md) start empty.
 They track only items implemented through rebrand delivery tasks. Add entries
-as each task delivers them.
+as each task delivers them. Trackers contain implemented definitions, usages,
+and constraints only; exclude pending work, progress notes, and validation statuses.
 
 1. On receiving a task, analyse it before implementation. Report the required
    tokens, components, and configuration dependencies and the implementation status of each. Keep this first
@@ -31,9 +32,21 @@ as each task delivers them.
 7. Track delivered components in `docs/rebrand/components.md` using only
    grouped, one-line entries with the component name, description, and source
    location. Record integration guidance in `.agents/rules/rebrand-stylesheets.md`.
+8. Update user-facing setup and behavior in `docs/manual/` with each delivered
+   slice. Keep the manual index current. Remove superseded guidance for the same
+   feature from older documents and replace it with a link to the manual; do not
+   duplicate configuration instructions across documentation locations.
 
 Keep both trackers current as implementations change so later tasks can reuse
 them without deviation or redundancy.
+
+## Continuous maintenance
+
+- Treat approved prototype details and session decisions as the delivery contract. Surface deviations before implementing them.
+- Maintain whole components as changes land: consolidate duplicate rules and states, keep source readable, and remove superseded code within scope.
+- Review each slice across HTML, styles, behavior, accessibility, and integration with delivered components.
+- When validation is authorized, compare the rendered result on desktop/mobile and in both appearances, including keyboard, overflow, empty, loading, and failure states as applicable. Report unverified behavior explicitly.
+- Keep delivery progress out of the finished `docs/rebrand/plan.md`; use the existing trackers for delivered items.
 
 ## Design decisions
 

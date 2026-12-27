@@ -1,4 +1,5 @@
 {% assign entry = include.entry %}
+{% assign personal_subtitle = entry.subtitle | default: '' | strip %}
 {% assign personal_score = nil %}
 {% if entry.current == false
     and entry.rating >= 1
@@ -9,7 +10,11 @@
     <div class="rebrand-personal__artwork">
         {% include rebrand/personal-cover.html entry=entry %}
     </div>
-    <div class="rebrand-personal__details">
+    <div
+        class="rebrand-personal__details"
+        tabindex="0"
+        role="region"
+        aria-label="Entry details">
         <div class="rebrand-personal__entry-heading">
             <div class="rebrand-personal__entry-title">
                 {% if include.kind == 'reading' %}
@@ -19,6 +24,9 @@
                 {% endif %}
                 <h3>{{ entry.title | escape }}</h3>
             </div>
+            {% if personal_subtitle != '' %}
+                <p class="rebrand-personal__subtitle">{{ personal_subtitle | escape }}</p>
+            {% endif %}
             <p class="rebrand-personal__creator">
                 {% if include.kind == 'reading' %}
                     <ion-icon name="create-outline" aria-hidden="true"></ion-icon>

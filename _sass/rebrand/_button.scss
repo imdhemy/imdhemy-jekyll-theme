@@ -20,6 +20,10 @@
     font-weight: var(--rebrand-font-weight-semibold);
   }
 
+  &--utility {
+    border-color: transparent;
+  }
+
   &:not(:disabled):not([aria-disabled="true"]):hover {
     background: var(--rebrand-button-hover-background, var(--rebrand-color-surface));
   }

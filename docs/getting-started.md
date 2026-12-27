@@ -126,7 +126,7 @@ Important:
 
 ## 6. Home and Post Experience
 
-- Home uses `layout: home` and includes hero, contributions, testimonials, latest posts, and social section.
+- Home uses `layout: home` and includes hero, contributions, certificates, testimonials, latest posts, and the [personal section](./manual/personal.md).
 - Posts use `layout: post` and include:
   - post header
   - optional post series (when `list` is set in front matter)

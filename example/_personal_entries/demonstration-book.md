@@ -1,5 +1,6 @@
 ---
-title: "Demonstration book"
+title: "A Demonstration Book with a Very Long Title That Wraps Across Several Lines"
+subtitle: "An extended example subtitle for reviewing narrow layouts and missing-cover placeholders"
 author:
   - "Example author"
 current: false

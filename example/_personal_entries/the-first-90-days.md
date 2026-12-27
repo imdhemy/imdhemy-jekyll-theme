@@ -1,5 +1,6 @@
 ---
 title: "The First 90 Days"
+subtitle: "Proven Strategies for Getting Up to Speed Faster and Smarter"
 author:
   - "Michael D. Watkins"
 cover: "/images/personal/the-first-90-days.png"

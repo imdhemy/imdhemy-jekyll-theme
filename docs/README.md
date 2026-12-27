@@ -1,8 +1,17 @@
 # Imdhemy Jekyll Theme Docs
 
-This directory contains the full user documentation for the theme.
+The [theme manual](./manual/README.md) contains current user-facing guidance
+for delivered rebrand features.
 
-## Documentation Map
+- [Footer](./manual/footer.md)
+- [Personal section](./manual/personal.md)
+
+The guides below cover the remaining theme features and legacy integration.
+For footer and personal-section setup, use the manual instead of superseded
+examples. Contributor design decisions, prototypes, tokens, and component
+indexes live in [`rebrand/`](./rebrand/).
+
+## Remaining feature guides
 
 - [Getting Started](./getting-started.md)
 - [Configuration Reference](./configuration.md)

@@ -23,6 +23,14 @@ The theme also ships with a reusable SEO foundation:
 - [Content Elements](./docs/content-elements.md)
 - [Upgrade Guide](./UPGRADE.md)
 
+## Theme manual
+
+Use the current manual for delivered rebrand features.
+
+- [Manual home](./docs/manual/README.md)
+- [Footer](./docs/manual/footer.md)
+- [Personal section](./docs/manual/personal.md)
+
 ## Optional Tooling
 
 The gem also ships an optional image optimization executable for downstream sites:

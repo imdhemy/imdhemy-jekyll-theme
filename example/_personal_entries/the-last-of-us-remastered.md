@@ -1,5 +1,7 @@
 ---
 title: "The Last of Us Remastered"
+# Demonstration subtitle for layout review.
+subtitle: "A journey across a changed world"
 studio:
   - "Naughty Dog"
 cover: "/images/personal/the-last-of-us-remastered.png"

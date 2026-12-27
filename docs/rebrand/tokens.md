@@ -87,7 +87,7 @@ Tokens are defined in `_sass/rebrand/_tokens.scss` and exported through
 Personal styles consume these tokens from `_sass/rebrand/_personal.scss` through
 `assets/css/rebrand.scss`. Cover sizing contains each supplied image without
 cropping; users trim covers before adding them. Missing covers use a neutral
-surface and entry title. Dialog interaction remains pending delivery.
+surface and entry title.
 
 ## Shared container
 

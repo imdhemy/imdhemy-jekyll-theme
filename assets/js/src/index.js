@@ -4,9 +4,13 @@ import {
   bookOutline,
   businessOutline,
   createOutline,
+  ellipse,
+  ellipseOutline,
   gameControllerOutline,
   star,
   starOutline,
+  swapHorizontalOutline,
+  trophyOutline,
   chevronBackOutline,
   chevronDownOutline,
   chevronForwardOutline,
@@ -29,8 +33,13 @@ import { init as initPostSeries } from './post-series';
 import { init as initReadingProgress } from './reading-progress';
 import { init as initSearch } from './search';
 import { init as initPersonal } from './rebrand/personal';
+import { init as initPersonalChess } from './rebrand/chess';
 
 addIcons({
+  'swap-horizontal-outline': swapHorizontalOutline,
+  'trophy-outline': trophyOutline,
+  ellipse,
+  'ellipse-outline': ellipseOutline,
   'book-outline': bookOutline,
   'business-outline': businessOutline,
   'create-outline': createOutline,
@@ -62,4 +71,5 @@ defineIonIcon();
   initReadingProgress();
   initSearch();
   initPersonal();
+  initPersonalChess();
 })();

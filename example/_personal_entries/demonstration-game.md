@@ -1,5 +1,6 @@
 ---
-title: "Demonstration game"
+title: "A Demonstration Game with a Very Long Name and an Equally Long Edition Title"
+subtitle: "The complete demonstration edition for reviewing text wrapping without a cover image"
 studio:
   - "Example studio"
 current: false
