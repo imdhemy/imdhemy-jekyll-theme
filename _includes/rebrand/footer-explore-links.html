@@ -12,7 +12,7 @@
         {%- assign item_label = item.explore_title | default: item.title | normalize_whitespace -%}
         {%- if item_label == label -%}
             <li class="rebrand-footer__explore-item">
-                <a class="rebrand-footer__explore-link rebrand-link rebrand-link--footer" href="{{ item.url | relative_url | escape }}">{{ item_label | escape }}</a>
+                <a class="rebrand-link rebrand-link--navigation" href="{{ item.url | relative_url | escape }}">{{ item_label | escape }}</a>
             </li>
         {%- endif -%}
     {%- endfor -%}

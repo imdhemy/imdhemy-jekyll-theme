@@ -59,7 +59,7 @@ Tokens are defined in `_sass/rebrand/_tokens.scss` and exported through
 - `--rebrand-focus-width` — Focus outline width. `2px`.
 - `--rebrand-focus-offset` — Link and button outline offset. `1px`.
 - `--rebrand-size-target` — Standard minimum interaction size. `44px`.
-- `--rebrand-size-link-compact` — Desktop fine-pointer Explore row height. `32px`.
+- `--rebrand-size-link-compact` — Desktop fine-pointer navigation link minimum height. `32px`.
 - `--rebrand-size-icon` — Interface and link icon size, also used to align footer social links. `24px`.
 
 ### Motion
@@ -92,7 +92,7 @@ surface and entry title.
 
 - `--rebrand-color-link` — Inline link text. Light `#4b6a91`, dark `var(--rebrand-color-accent)` (`#88c0d0`).
 - `--rebrand-color-link-highlight` — Hover, focus and active background. Light `rgb(236 239 244 / 45%)`, dark `rgb(76 86 106 / 30%)`.
-- `--rebrand-color-link-footer` — Explore link text. Light `#5c6881`, dark `#abb9cf`. Hover, focus and active states use `--rebrand-color-text`.
+- `--rebrand-color-link-navigation` — Navigation link text. Light `#5c6881`, dark `#abb9cf`. Hover, focus and active states use `--rebrand-color-text`.
 - `--rebrand-color-link-icon` — Icon link color. Light `#6d7a96`, dark `#ccd4e1`. Hover, focus and active states use `--rebrand-color-accent`.
 - `--rebrand-radius-link` — Inline highlight corner radius. `0.25em`.
 - `--rebrand-duration-link` — Link transition duration. `200ms`. Reduced motion disables the transition.

@@ -22,6 +22,20 @@ Before planning, creating or editing files:
    miss.
 4. Follow all applicable rules before proceeding
 
+## Shared UI components
+
+Build every UI element from shared components, even when it has only one use.
+Reuse an existing component first. If a requirement is missing, add a reusable
+variant or input, or create a shared component for a new responsibility.
+Name variants by what they do so any caller can use them.
+
+Pages and sections own content, placement and spacing between components.
+Components own their markup, appearance, sizing, interaction states and behavior.
+Never override these for a specific page, section or caller. In particular,
+do not target a shared component's classes from a caller's stylesheet.
+For example, Explore uses the navigation link variant, which owns its target
+height and wrapping.
+
 ## Current Goal
 
 Rebrand the theme according to `docs/rebrand/plan.md`. Read the plan before starting rebranding work and use its current

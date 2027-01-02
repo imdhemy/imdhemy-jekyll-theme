@@ -75,7 +75,6 @@
   }
 
   &__explore {
-    --rebrand-footer-link-height: var(--rebrand-size-target);
     min-width: 0;
   }
 
@@ -85,18 +84,6 @@
     font: inherit;
     font-weight: var(--rebrand-font-weight-semibold);
     letter-spacing: normal;
-  }
-
-  &__explore-link {
-    box-sizing: border-box;
-    display: flex;
-    align-items: center;
-    min-height: var(--rebrand-footer-link-height);
-    padding-block: max(0px, calc((var(--rebrand-footer-link-height) - 1lh) / 2));
-    white-space: normal;
-    width: fit-content;
-    max-width: 100%;
-    overflow-wrap: anywhere;
   }
 
   &__custom {
@@ -127,11 +114,6 @@
   &__subscribe-row {
     display: flex;
     gap: var(--rebrand-space-2);
-
-    .rebrand-button {
-      --rebrand-button-hover-background: var(--rebrand-color-page);
-      flex-shrink: 0;
-    }
   }
 
   &__email {
@@ -187,17 +169,5 @@
     &__closing {
       padding: var(--rebrand-space-5) var(--rebrand-space-4);
     }
-  }
-}
-
-@media (hover: hover) and (pointer: fine) and (min-width: 48.01rem) {
-  .rebrand-footer__explore {
-    --rebrand-footer-link-height: var(--rebrand-size-link-compact);
-  }
-}
-
-@media (any-pointer: coarse) {
-  .rebrand-footer__explore {
-    --rebrand-footer-link-height: var(--rebrand-size-target);
   }
 }
