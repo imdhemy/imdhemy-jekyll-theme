@@ -44,8 +44,11 @@ proportions without cropping, so trim them before adding them. Empty albums
 show their empty messages. Without JavaScript, album previews remain static.
 
 Recent game loads the latest completed standard-chess game from Chess.com in
-the browser, across time controls. A successful game is cached locally for 24
-hours per normalized username. Retry bypasses that cache. Empty and failed
+the browser, across time controls. In the replay, your username links to your
+Chess.com profile. The opponent’s name appears as plain text.
+
+A successful game is cached locally for 24 hours per normalized username.
+Retry bypasses that cache. Empty and failed
 requests have separate messages; without JavaScript, the widget asks visitors
 to enable it. Chess piece attribution and licenses ship in
 [`assets/images/chess/`](../../assets/images/chess).

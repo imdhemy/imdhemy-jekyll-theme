@@ -12,7 +12,19 @@
 
 ## Controls
 
-- `rebrand-button` — Outlined button with primary emphasis, transparent-border utility variant, and interaction states, implemented in `_sass/rebrand/_button.scss`.
+- `rebrand-button` — Outlined button with primary emphasis, transparent-border utility variant, and persistent current-step styling, implemented in `_sass/rebrand/_button.scss`.
+
+- `rebrand-button--on-surface` — Non-shrinking button with a page-colored hover background, implemented in `_sass/rebrand/_button.scss` and used by `_includes/rebrand/footer-mailchimp.html`.
+
+- `rebrand-button--square` — Square control with a solid background and pointer input over a non-interactive layer, implemented in `_sass/rebrand/_button.scss` and used by `_includes/rebrand/personal.html`.
+
+- `rebrand-button--compact` — Narrow button with wrapping labels, implemented in `_sass/rebrand/_button.scss` and used by `assets/js/src/rebrand/chess-replay.js`.
+
+- `rebrand-link` — Shared inline link with a rounded highlight and keyboard focus outline, implemented in `_sass/rebrand/_link.scss` and used by `assets/js/src/rebrand/chess-replay.js`.
+
+- `rebrand-link--navigation` — Wrapping navigation link with responsive target height and a text color transition, implemented in `_sass/rebrand/_link.scss` and used by `_includes/rebrand/footer-explore-links.html`.
+
+- `rebrand-link--icon` — Icon link with a centered glyph and accent color transition, implemented in `_sass/rebrand/_link.scss` and used by `_includes/rebrand/footer-identity.html`.
 
 ## Personal section
 

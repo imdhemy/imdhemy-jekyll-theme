@@ -12,7 +12,7 @@ const playerRow = (player) => {
     const username = document.createElement(player.current ? 'a' : 'span');
     username.textContent = player.name;
     if (player.current) {
-        username.className = 'rebrand-personal__player-current';
+        username.className = 'rebrand-link';
         username.href = `https://www.chess.com/member/${encodeURIComponent(player.name.trim().toLowerCase())}`;
     }
     row.append(icon, label, username);
@@ -47,7 +47,7 @@ const moveList = (game, select) => {
     ['Start', ...game.moves.map((move) => move.label)].forEach((label, index) => {
         const button = document.createElement('button');
         button.type = 'button';
-        button.className = 'rebrand-button rebrand-button--utility';
+        button.className = 'rebrand-button rebrand-button--utility rebrand-button--compact';
         button.textContent = label;
         button.tabIndex = index === 0 ? 0 : -1;
         button.addEventListener('click', () => {

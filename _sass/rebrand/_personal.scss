@@ -216,14 +216,6 @@ body:has(.rebrand-personal__dialog[open]) {
   pointer-events: none;
 }
 
-.rebrand-personal__controls .rebrand-button {
-  width: var(--rebrand-size-target);
-  min-height: var(--rebrand-size-target);
-  padding: var(--rebrand-space-2);
-  background: var(--rebrand-color-page);
-  pointer-events: auto;
-}
-
 .rebrand-personal__counter {
   display: flex;
   justify-content: center;
@@ -235,10 +227,6 @@ body:has(.rebrand-personal__dialog[open]) {
 .rebrand-personal__controls[hidden],
 .rebrand-personal__counter[hidden] {
   display: none;
-}
-
-.rebrand-personal__controls [aria-disabled="true"] {
-  opacity: .6;
 }
 
 .rebrand-personal__dialog-content {
@@ -535,20 +523,6 @@ body:has(.rebrand-personal__dialog[open]) {
   overscroll-behavior: contain;
 }
 
-.rebrand-personal__moves .rebrand-button {
-  min-width: 0;
-  min-height: var(--rebrand-size-target);
-  padding-inline: var(--rebrand-space-1);
-  overflow-wrap: anywhere;
-}
-
-.rebrand-personal__moves [aria-current="step"],
-.rebrand-personal__moves .rebrand-button[aria-current="step"]:not(:disabled):not([aria-disabled="true"]):hover,
-.rebrand-personal__moves .rebrand-button[aria-current="step"]:not(:disabled):not([aria-disabled="true"]):active {
-  background: var(--rebrand-color-divider);
-  box-shadow: inset 0 -2px var(--rebrand-color-accent);
-}
-
 .rebrand-personal__details .rebrand-personal__chess-attribution {
   margin-top: var(--rebrand-space-3);
   color: var(--rebrand-color-text-muted);
@@ -586,8 +560,7 @@ body:has(.rebrand-personal__dialog[open]) {
   margin-top: var(--rebrand-space-1);
 }
 
-.rebrand-personal__match-player > span:last-child,
-.rebrand-personal__match-player > a:last-child {
+.rebrand-personal__match-player > :last-child {
   min-width: 0;
   overflow-wrap: anywhere;
 }
@@ -622,21 +595,6 @@ body:has(.rebrand-personal__dialog[open]) {
 .rebrand-personal__match-outcome > span {
   min-width: 0;
   overflow-wrap: anywhere;
-}
-
-.rebrand-personal__player-current {
-  color: var(--rebrand-color-accent);
-  font-weight: var(--rebrand-font-weight-semibold);
-  text-decoration: none;
-}
-
-.rebrand-personal__player-current:hover {
-  text-decoration: underline;
-}
-
-.rebrand-personal__player-current:focus-visible {
-  outline: var(--rebrand-focus-width) solid var(--rebrand-color-accent);
-  outline-offset: var(--rebrand-focus-offset);
 }
 
 @media (hover: hover) and (pointer: fine) {
