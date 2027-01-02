@@ -14,6 +14,12 @@
 
 - `rebrand-button` — Outlined button with primary emphasis, transparent-border utility variant, and interaction states, implemented in `_sass/rebrand/_button.scss`.
 
+- `rebrand-link` — Shared inline link with a rounded highlight and keyboard focus outline, implemented in `_sass/rebrand/_link.scss` and used by `assets/js/src/rebrand/chess-replay.js`.
+
+- `rebrand-link--footer` — Explore navigation variant with a text color transition, implemented in `_sass/rebrand/_link.scss` and used by `_includes/rebrand/footer-explore-links.html`.
+
+- `rebrand-link--icon` — Icon link with a centered glyph and accent color transition, implemented in `_sass/rebrand/_link.scss` and used by `_includes/rebrand/footer-identity.html`.
+
 ## Personal section
 
 - `rebrand-personal` — Reading/Playing classification, ordering, static previews, empty states, cover placeholders, responsive dialogs, and progressive album interaction, implemented in `_includes/rebrand/personal.html`, `_includes/rebrand/personal-album.html`, `_includes/rebrand/personal-cover.html`, and `_includes/rebrand/personal-entry.html`, `_sass/rebrand/_personal.scss`, `assets/js/src/rebrand/personal.js`, and `assets/js/src/rebrand/personal-dialog.js`.

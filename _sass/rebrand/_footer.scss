@@ -29,19 +29,6 @@
     list-style: none;
   }
 
-  &__wordmark,
-  &__social-link,
-  &__explore-link {
-    text-decoration: none;
-  }
-
-  &__wordmark:focus-visible,
-  &__social-link:focus-visible,
-  &__explore-link:focus-visible {
-    outline: var(--rebrand-focus-width) solid var(--rebrand-color-accent);
-    outline-offset: var(--rebrand-focus-offset);
-  }
-
   &__identity {
     min-width: 0;
     padding: var(--rebrand-space-6) var(--rebrand-space-6) var(--rebrand-space-6) 0;
@@ -53,6 +40,12 @@
     font-size: var(--rebrand-font-size-wordmark);
     font-weight: var(--rebrand-font-weight-semibold);
     letter-spacing: var(--rebrand-tracking-wordmark);
+    text-decoration: none;
+
+    &:focus-visible {
+      outline: var(--rebrand-focus-width) solid var(--rebrand-color-accent);
+      outline-offset: var(--rebrand-focus-offset);
+    }
   }
 
   &__accent {
@@ -72,30 +65,6 @@
 
   &__social-item {
     display: flex;
-  }
-
-  &__social-link {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    width: var(--rebrand-size-target);
-    height: var(--rebrand-size-target);
-    color: var(--rebrand-color-text-muted);
-
-    &:is(:hover, :focus-visible) {
-      color: var(--rebrand-color-text);
-    }
-  }
-
-  &__icon {
-    flex-shrink: 0;
-    width: var(--rebrand-size-icon);
-    height: var(--rebrand-size-icon);
-    pointer-events: none;
-  }
-
-  &__social-link:is(:hover, :focus-visible) .rebrand-footer__icon {
-    animation: rebrand-footer-icon-lift var(--rebrand-duration-icon) var(--rebrand-easing-standard);
   }
 
   &__tagline {
@@ -127,12 +96,7 @@
     white-space: normal;
     width: fit-content;
     max-width: 100%;
-    color: var(--rebrand-color-text-muted);
     overflow-wrap: anywhere;
-
-    &:is(:hover, :focus-visible) {
-      color: var(--rebrand-color-text);
-    }
   }
 
   &__custom {
@@ -199,12 +163,6 @@
   }
 }
 
-@keyframes rebrand-footer-icon-lift {
-  50% {
-    transform: translateY(var(--rebrand-icon-lift));
-  }
-}
-
 @media (max-width: 64rem) {
   .rebrand-footer__closing {
     grid-template-columns: minmax(0, 1fr);
@@ -243,10 +201,3 @@
     --rebrand-footer-link-height: var(--rebrand-size-target);
   }
 }
-
-@media (prefers-reduced-motion: reduce) {
-  .rebrand-footer__social-link:is(:hover, :focus-visible) .rebrand-footer__icon {
-    animation: none;
-  }
-}
-

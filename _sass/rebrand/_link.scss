@@ -1,0 +1,53 @@
+.rebrand-link {
+  color: var(--rebrand-color-link);
+  text-decoration: none;
+  border-radius: var(--rebrand-radius-link);
+  transition: background-color var(--rebrand-duration-link) var(--rebrand-easing-link);
+
+  &:is(:hover, :focus, :active) {
+    background-color: var(--rebrand-color-link-highlight);
+  }
+
+  &:focus-visible {
+    outline: var(--rebrand-focus-width) solid var(--rebrand-color-accent);
+    outline-offset: var(--rebrand-focus-offset);
+  }
+
+  &--footer {
+    --rebrand-link-interaction-color: var(--rebrand-color-text);
+    color: var(--rebrand-color-link-footer);
+  }
+
+  &--icon {
+    --rebrand-link-interaction-color: var(--rebrand-color-accent);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--rebrand-size-target);
+    height: var(--rebrand-size-target);
+    color: var(--rebrand-color-link-icon);
+
+    > ion-icon {
+      flex-shrink: 0;
+      width: var(--rebrand-size-icon);
+      height: var(--rebrand-size-icon);
+      pointer-events: none;
+    }
+  }
+
+  &--footer,
+  &--icon {
+    transition-property: color;
+
+    &:is(:hover, :focus, :active) {
+      color: var(--rebrand-link-interaction-color);
+      background-color: transparent;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rebrand-link {
+    transition: none;
+  }
+}

@@ -12,7 +12,7 @@ const playerRow = (player) => {
     const username = document.createElement(player.current ? 'a' : 'span');
     username.textContent = player.name;
     if (player.current) {
-        username.className = 'rebrand-personal__player-current';
+        username.className = 'rebrand-link';
         username.href = `https://www.chess.com/member/${encodeURIComponent(player.name.trim().toLowerCase())}`;
     }
     row.append(icon, label, username);

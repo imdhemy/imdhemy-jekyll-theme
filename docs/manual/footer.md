@@ -33,6 +33,8 @@ footer:
 
 Each social entry has an `icon`, destination `url`, and accessible link name in
 `label`. Supported icons are `github`, `linkedin`, `twitter`, `youtube`, and `rss`.
+Icons change to the accent color on hover, focus and activation. Each link keeps
+a 44px square target.
 
 ### Explore
 
@@ -51,7 +53,8 @@ explore_order: 1
 
 Links use each item's generated URL. Ordered items appear first, with lower
 numbers first. Equal orders and unordered items sort alphabetically by displayed
-label.
+label. Explore links change text color on hover, focus and activation. Keyboard
+focus also adds a visible outline.
 
 ### Custom column
 

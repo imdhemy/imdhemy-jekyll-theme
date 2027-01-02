@@ -8,11 +8,11 @@
                 {% for social in site.footer.identity.social %}
                     <li class="rebrand-footer__social-item">
                         <a
-                            class="rebrand-footer__social-link"
+                            class="rebrand-link rebrand-link--icon"
                             href="{{ social.url | relative_url | escape }}"
                             aria-label="{{ social.label | default: social.url | escape }}"
                         >
-                            <ion-icon class="rebrand-footer__icon" name="logo-{{ social.icon | escape }}" aria-hidden="true"></ion-icon>
+                            <ion-icon name="logo-{{ social.icon | escape }}" aria-hidden="true"></ion-icon>
                         </a>
                     </li>
                 {% endfor %}

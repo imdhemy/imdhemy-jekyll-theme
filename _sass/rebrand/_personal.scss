@@ -586,8 +586,7 @@ body:has(.rebrand-personal__dialog[open]) {
   margin-top: var(--rebrand-space-1);
 }
 
-.rebrand-personal__match-player > span:last-child,
-.rebrand-personal__match-player > a:last-child {
+.rebrand-personal__match-player > :last-child {
   min-width: 0;
   overflow-wrap: anywhere;
 }
@@ -622,21 +621,6 @@ body:has(.rebrand-personal__dialog[open]) {
 .rebrand-personal__match-outcome > span {
   min-width: 0;
   overflow-wrap: anywhere;
-}
-
-.rebrand-personal__player-current {
-  color: var(--rebrand-color-accent);
-  font-weight: var(--rebrand-font-weight-semibold);
-  text-decoration: none;
-}
-
-.rebrand-personal__player-current:hover {
-  text-decoration: underline;
-}
-
-.rebrand-personal__player-current:focus-visible {
-  outline: var(--rebrand-focus-width) solid var(--rebrand-color-accent);
-  outline-offset: var(--rebrand-focus-offset);
 }
 
 @media (hover: hover) and (pointer: fine) {
